@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Trikot-Jagd</title>
+<meta name="description" content="Günstige originale Fußballtrikots, jeden Tag neu gesucht.">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; object-src 'none'; base-uri 'none'">
+<meta name="theme-color" content="#12213f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Trikot-Jagd">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="preload" href="fonts/archivo-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="kopf" id="kopf">
+  <svg class="stoff" aria-hidden="true" preserveAspectRatio="xMidYMax slice" viewBox="0 0 400 120" id="stoff"></svg>
+  <div class="kopf-in">
+    <h1 id="titel">Trikot-Jagd</h1>
+    <p id="stand" role="status">Deals werden geladen</p>
+  </div>
+</header>
+
+<main>
+  <div class="suche" id="suchleiste">
+    <input id="q" type="search" placeholder="Verein, Land oder Shop" aria-label="Verein, Land oder Shop suchen" enterkeyhint="search">
+    <button class="knopf" id="filterAuf" type="button">Filter<span id="filterZahl" hidden></span></button>
+  </div>
+  <div class="reihe" id="gruppen" role="group" aria-label="Bereich"></div>
+  <div id="installieren" class="hinweis" hidden>
+    <p><b>Als App nutzen:</b> In Safari unten auf Teilen tippen, dann „Zum Home-Bildschirm“.</p>
+    <button type="button" class="textknopf" id="installWeg">Ausblenden</button>
+  </div>
+  <div class="raster" id="liste"></div>
+  <section id="wissen" class="wissen" hidden></section>
+</main>
+
+<nav class="leiste" id="leiste" aria-label="Hauptbereiche"></nav>
+
+<dialog id="detail" aria-label="Trikot"></dialog>
+<dialog id="filter" aria-label="Filter">
+  <form method="dialog">
+    <h2>Filter</h2>
+    <label class="feld">Liga<select id="liga"></select></label>
+    <fieldset class="feld"><legend>Meine Größe</legend><div class="wahl" id="groessen"></div></fieldset>
+    <fieldset class="feld"><legend>Zustand</legend><div class="wahl" id="zustand"></div></fieldset>
+    <label class="feld">Höchstpreis: <output id="maxText"></output><input id="max" type="range" min="15" max="100" step="5"></label>
+    <label class="feld">Sortieren<select id="sortierung"><option value="neu">Neueste zuerst</option><option value="preis">Günstigste zuerst</option><option value="rabatt">Höchster Rabatt zuerst</option></select></label>
+    <div class="fuss"><button type="button" class="knopf" id="leeren">Zurücksetzen</button><button class="knopf haupt" id="zeigen">Anzeigen</button></div>
+  </form>
+</dialog>
+<div id="meldung" role="status" hidden></div>
+<script src="app.js" type="module"></script>
+</body>
+</html>
