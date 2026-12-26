@@ -36,7 +36,7 @@ input[type=search],select{height:46px;border:1.5px solid var(--linie);border-rad
 .hinweis{margin-top:16px;padding:12px 14px;border-left:4px solid var(--gelb);background:var(--foto);font-size:15px}
 .textknopf{border:0;background:none;padding:10px 0;min-height:44px;color:var(--blau);font-weight:650}
 
-.raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(158px,45%),1fr));gap:24px 12px;margin-top:16px}
+.raster{display:grid;align-items:start;grid-template-columns:repeat(auto-fill,minmax(min(158px,45%),1fr));gap:24px 12px;margin-top:16px}
 .karte{position:relative}
 .karte .auf{display:block;width:100%;text-align:left;border:0;background:none;padding:0}
 .bild{position:relative;display:block;aspect-ratio:1/1.12;background:var(--foto);overflow:hidden;border-radius:4px}
@@ -50,6 +50,19 @@ input[type=search],select{height:46px;border:1.5px solid var(--linie);border-rad
 .herz{position:absolute;right:4px;top:4px;width:44px;height:44px;border:0;background:none;display:grid;place-items:center}
 .herz svg{width:34px;height:34px;padding:7px;border-radius:50%;background:#fff;fill:none;stroke:#12213f;stroke-width:2}
 .herz[aria-pressed=true] svg{fill:#12213f}
+.mehr{margin-top:8px}
+.mehr summary{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:44px;padding:0 10px;border:1.5px solid var(--linie);border-radius:8px;font-size:14px;font-weight:650;cursor:pointer;list-style:none}
+.mehr summary::-webkit-details-marker{display:none}
+.mehr summary::after{content:"";flex:none;width:8px;height:8px;margin:-4px 3px 0 0;border:solid var(--blau);border-width:0 2.5px 2.5px 0;rotate:45deg}
+.mehr[open] summary::after{rotate:225deg;margin-top:4px}
+.shops{list-style:none;margin:0;padding:0}
+.shops li{border-bottom:1.5px solid var(--linie)}
+.shops a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:46px;padding:6px 2px;color:var(--tinte);text-decoration:none;font-size:14px;line-height:1.2}
+.shops span{overflow-wrap:anywhere;color:var(--blau);font-weight:600}
+.shops small{display:block;color:var(--leise);font-weight:400;font-size:12.5px;margin-top:2px}
+.shops b{flex:none;font-variant-numeric:tabular-nums}
+.shops li:first-child b{background:var(--gelb);color:var(--navy);padding:3px 6px}
+.text .mehr{margin-top:18px}.text .mehr :is(summary,a){font-size:16px}
 .leer{grid-column:1/-1;padding:32px 0;max-width:46ch}
 .leer h2,.wissen h2{font-size:22px;font-weight:750;line-height:1.2}
 .leer p{margin:8px 0 16px;color:var(--leise)}

@@ -1,7 +1,403 @@
 {
- "stand": "2026-12-25T19:55",
- "neu": 4,
+ "stand": "2026-12-26T11:55",
+ "neu": 7,
  "deals": [
+  {
+   "id": "thehoff-dfb-confed2017-heim-20261226",
+   "titel": "Deutschland Heimtrikot Confed Cup 2017",
+   "verein": "Deutschland",
+   "kategorie": "national",
+   "liga": "Nationalteam",
+   "land": "Nationalteams",
+   "retro": true,
+   "preis": 44,
+   "preisAlt": null,
+   "shop": "The Hoff Classics",
+   "url": "https://www.thehoffclassics.com/product/23744123/deutschland-2016-17-adidas-confed-cup-home-trikot-l",
+   "bild": "https://primary.jwwb.nl/public/x/m/e/temp-lnoethtfyoopjgoktfvh/photoroom_20260726_195056-high.jpg",
+   "zustand": "gebraucht",
+   "groessen": "L",
+   "gefunden": "2026-12-26",
+   "hinweis": "Gebraucht, Saison 2016/17 (Confed Cup), adidas, Größe L (52×74 cm), laut Shop „sehr guter Zustand“ – Flecken/Ziehfäden/Flock nicht erwähnt, Fotos prüfen. Einzelstück, Verfügbarkeit nicht eindeutig. Zzgl. Versand.",
+   "farbe1": "#ffffff",
+   "farbe2": "#000000",
+   "versand": "zzgl. Versand",
+   "gruppe": "thehoff-dfb-confed2017-heim-20261226"
+  },
+  {
+   "id": "snipes-dfb-heim26-20261226",
+   "titel": "Deutschland Heimtrikot 2026",
+   "verein": "Deutschland",
+   "kategorie": "national",
+   "liga": "Nationalteam",
+   "land": "Nationalteams",
+   "retro": false,
+   "preis": 40,
+   "preisAlt": 99.99,
+   "shop": "Snipes",
+   "url": "https://www.snipes.com/de-de/p/adidas-originals-deutschland-dfb-2026-heimtrikot-weiss-92883",
+   "bild": "https://www.picksport.de/media/b6/92/f4/1791458727/KD8363-f.webp?ts=1791458727",
+   "zustand": "neu",
+   "groessen": "XS–XXL gelistet (Bestand unklar)",
+   "gefunden": "2026-12-26",
+   "hinweis": "adidas Art.-Nr. KD8363, −60 % im Winter Sale. Zzgl. Versand (frei ab 60 €).",
+   "farbe1": "#ffffff",
+   "farbe2": "#000000",
+   "versand": "zzgl. Versand",
+   "gruppe": "KD8363"
+  },
+  {
+   "id": "picksport-dfb-heim26-20261226",
+   "titel": "Deutschland Heimtrikot 2026",
+   "verein": "Deutschland",
+   "kategorie": "national",
+   "liga": "Nationalteam",
+   "land": "Nationalteams",
+   "retro": false,
+   "preis": 45.98,
+   "preisAlt": 100,
+   "shop": "PickSport",
+   "url": "https://www.picksport.de/herren-dfb-trikot-h-jsy-kd8363-kd8363030000598",
+   "bild": "https://www.picksport.de/media/b6/92/f4/1791458727/KD8363-f.webp?ts=1791458727",
+   "zustand": "neu",
+   "groessen": "S, M, XL, XXL, 3XL (L ausverkauft)",
+   "gefunden": "2026-12-26",
+   "hinweis": "adidas Art.-Nr. KD8363. 39,99 € + 5,99 € Versand (frei ab 89 €) = 45,98 €.",
+   "farbe1": "#ffffff",
+   "farbe2": "#000000",
+   "versand": "inkl. Versand",
+   "gruppe": "KD8363"
+  },
+  {
+   "id": "nike-polen-heim26-20261226",
+   "titel": "Polen Heimtrikot 2026",
+   "verein": "Polen",
+   "kategorie": "national",
+   "liga": "Nationalteam",
+   "land": "Nationalteams",
+   "retro": false,
+   "preis": 59.99,
+   "preisAlt": 109.99,
+   "shop": "Nike",
+   "url": "https://www.nike.com/de/t/polen-2026-nike-replika-fussballtrikot-heimspiel-mit-dri-fit-technologie-herren-Iojyc7rH/IO8507-100",
+   "bild": "https://static.nike.com/a/images/c_limit,w_318,f_auto/t_product_v1/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/7828a73d-21df-45e6-9965-730eb69a36f5/POL+M+NK+DF+JSY+SS+STAD+HM.png",
+   "zustand": "neu",
+   "groessen": "XS–3XL gelistet (Bestand unklar)",
+   "gefunden": "2026-12-26",
+   "hinweis": "Stadium-Replica IO8507-100, 54,99 € + 5 € Versand (mit Nike-Mitgliedschaft ab 50 € versandfrei = 54,99 €), −50 %.",
+   "farbe1": "#ffffff",
+   "farbe2": "#dc143c",
+   "versand": "inkl. Versand",
+   "gruppe": "IO8507"
+  },
+  {
+   "id": "flyeralarm-dfb-heim26-20261226",
+   "titel": "Deutschland Heimtrikot 2026",
+   "verein": "Deutschland",
+   "kategorie": "national",
+   "liga": "Nationalteam",
+   "land": "Nationalteams",
+   "retro": false,
+   "preis": 50,
+   "preisAlt": 100,
+   "shop": "Flyeralarm Sports",
+   "url": "https://www.flyeralarm-sports.com/adidas-DFB-Heim-Trikot-WM-2026",
+   "bild": "https://www.picksport.de/media/b6/92/f4/1791458727/KD8363-f.webp?ts=1791458727",
+   "zustand": "neu",
+   "groessen": "XS–4XL gelistet (Bestand unklar)",
+   "gefunden": "2026-12-26",
+   "hinweis": "adidas Art.-Nr. KD8363, −50 %. Zzgl. Versand (frei ab 70 €).",
+   "farbe1": "#ffffff",
+   "farbe2": "#000000",
+   "versand": "zzgl. Versand",
+   "gruppe": "KD8363"
+  },
+  {
+   "id": "cfs-napoli-authentic-heim2526-20261226",
+   "titel": "SSC Neapel Authentic Heimtrikot 25/26",
+   "verein": "SSC Neapel",
+   "kategorie": "international",
+   "liga": "Serie A",
+   "land": "Italien",
+   "retro": false,
+   "preis": 57.23,
+   "preisAlt": 132.24,
+   "shop": "Classic Football Shirts (UK)",
+   "url": "https://www.classicfootballshirts.co.uk/2025-26-napoli-authentic-home-shirteasscn26g01.html",
+   "bild": null,
+   "zustand": "neu",
+   "groessen": "gelistet (Bestand unklar)",
+   "gefunden": "2026-12-26",
+   "hinweis": "EA7 Authentic, neu mit Etikett. £34,99 statt £114,99 (−70 %), umgerechnet mit ca. 1,15 €/£ ≈ 40,24 € + 9,99 € Versand + 7 € pauschale Einfuhrabgabe (an der Kasse, MwSt. inkl.) ≈ 57 €. Ohne Beflockung; Größen nicht geprüft.",
+   "farbe1": "#12a0d7",
+   "farbe2": "#ffffff",
+   "versand": "inkl. Versand",
+   "gruppe": "ssc neapel authentic heimtrikot 25/26"
+  },
+  {
+   "id": "adidas-riverplate-heim2526-20261226",
+   "titel": "River Plate Heimtrikot 25/26",
+   "verein": "River Plate",
+   "kategorie": "international",
+   "liga": "Liga Profesional (Argentinien)",
+   "land": "Argentinien",
+   "retro": false,
+   "preis": 50,
+   "preisAlt": 100,
+   "shop": "adidas Outlet",
+   "url": "https://www.adidas.de/river-plate-25-26-heimtrikot/JI7073.html",
+   "bild": "https://assets.adidas.com/images/c_fill,g_auto,w_1200,h_630,f_auto,q_auto/w_500,f_auto,q_auto/a35b9c7277cc41d7ab78507c0df182e5_9366/River_Plate_25-26_Heimtrikot_Weiss_JI7073_21_model.jpg",
+   "zustand": "neu",
+   "groessen": "gelistet (Bestand unklar)",
+   "gefunden": "2026-12-26",
+   "hinweis": "Art.-Nr. JI7073, −50 % laut Produktseite (Liste zeigt teils 40 €). Zzgl. Versand (Betrag nicht angegeben).",
+   "farbe1": "#ffffff",
+   "farbe2": "#d71920",
+   "versand": "zzgl. Versand",
+   "gruppe": "JI7073"
+  },
+  {
+   "id": "adidas-realmadrid-heim-authentic2526-20261226",
+   "titel": "Real Madrid Authentic Heimtrikot 25/26",
+   "verein": "Real Madrid",
+   "kategorie": "international",
+   "liga": "La Liga",
+   "land": "Spanien",
+   "retro": false,
+   "preis": 90,
+   "preisAlt": 150,
+   "shop": "adidas Outlet",
+   "url": "https://www.adidas.de/real-madrid-25-26-authentic-heimtrikot/JV5918.html",
+   "bild": "https://assets.adidas.com/images/c_fill,g_auto,w_1200,h_630,f_auto,q_auto/w_500,f_auto,q_auto/2301d0c0b0db4c9f8779b07fb7e9127c_9366/Real_Madrid_25-26_Authentic_Heimtrikot_Weiss_JV5918_HM1.jpg",
+   "zustand": "neu",
+   "groessen": "gelistet (Bestand unklar)",
+   "gefunden": "2026-12-26",
+   "hinweis": "Authentic, Art.-Nr. JV5918, −40 % laut Produktseite (Liste zeigt 60 € als Tiefstpreis). Zzgl. Versand.",
+   "farbe1": "#ffffff",
+   "farbe2": "#1b2a4a",
+   "versand": "zzgl. Versand",
+   "gruppe": "JV5918"
+  },
+  {
+   "id": "adidas-italien-auswaerts26-20261226",
+   "titel": "Italien Auswärtstrikot 2026",
+   "verein": "Italien",
+   "kategorie": "national",
+   "liga": "Nationalteam",
+   "land": "Nationalteams",
+   "retro": false,
+   "preis": 65,
+   "preisAlt": 100,
+   "shop": "adidas Outlet",
+   "url": "https://www.adidas.de/italien-26-auswartstrikot/KC8704.html",
+   "bild": "https://assets.adidas.com/images/w_600,f_auto,q_auto/946cf4b72eb24d3ba83fbddcfe4ec3f0_9366/Italien_26_Auswartstrikot_Blau_KC8704_000_plp_model.jpg",
+   "zustand": "neu",
+   "groessen": "gelistet (Bestand unklar)",
+   "gefunden": "2026-12-26",
+   "hinweis": "Art.-Nr. KC8704, −35 %. Zzgl. Versand (Betrag nicht angegeben).",
+   "farbe1": "#a9d4ea",
+   "farbe2": "#ffffff",
+   "versand": "zzgl. Versand",
+   "gruppe": "KC8704"
+  },
+  {
+   "id": "adidas-hsv-trikot-blau-20261226",
+   "titel": "Hamburger SV Trikot (blau)",
+   "verein": "Hamburger SV",
+   "kategorie": "bundesliga",
+   "liga": "Bundesliga",
+   "land": "Deutschland",
+   "retro": false,
+   "preis": 60,
+   "preisAlt": 100,
+   "shop": "adidas Outlet",
+   "url": "https://www.adidas.de/hamburger-sv-trikot/KK6459.html",
+   "bild": "https://assets.adidas.com/images/c_fill,g_auto,w_1200,h_630,f_auto,q_auto/w_500,f_auto,q_auto/b73b9db1eb644cd6af90a7f177fe2e0f_9366/HAMBURGER_SV_TRIKOT_Blau_KK6459_21_model.jpg",
+   "zustand": "neu",
+   "groessen": "L gelistet (Bestand unklar)",
+   "gefunden": "2026-12-26",
+   "hinweis": "Art.-Nr. KK6459, blau, −40 % laut Produktseite. Saison/Variante nennt adidas nicht. Zzgl. Versand.",
+   "farbe1": "#1a4f9c",
+   "farbe2": "#ffffff",
+   "versand": "zzgl. Versand",
+   "gruppe": "KK6459"
+  },
+  {
+   "id": "adidas-dfb-heim26-20261226",
+   "titel": "Deutschland Heimtrikot 2026",
+   "verein": "Deutschland",
+   "kategorie": "national",
+   "liga": "Nationalteam",
+   "land": "Nationalteams",
+   "retro": false,
+   "preis": 50,
+   "preisAlt": 100,
+   "shop": "adidas Outlet",
+   "url": "https://www.adidas.de/deutschland-26-heimtrikot/KD8363.html",
+   "bild": "https://www.picksport.de/media/b6/92/f4/1791458727/KD8363-f.webp?ts=1791458727",
+   "zustand": "neu",
+   "groessen": "gelistet (Bestand unklar)",
+   "gefunden": "2026-12-26",
+   "hinweis": "Art.-Nr. KD8363, −50 %. Tiefstpreis zuletzt 30 €. Zzgl. Versand (Betrag nicht angegeben).",
+   "farbe1": "#ffffff",
+   "farbe2": "#000000",
+   "versand": "zzgl. Versand",
+   "gruppe": "KD8363"
+  },
+  {
+   "id": "adidas-dfb-heim-langarm26-20261226",
+   "titel": "Deutschland Heimtrikot Langarm 2026",
+   "verein": "Deutschland",
+   "kategorie": "national",
+   "liga": "Nationalteam",
+   "land": "Nationalteams",
+   "retro": false,
+   "preis": 55,
+   "preisAlt": 110,
+   "shop": "adidas Outlet",
+   "url": "https://www.adidas.de/deutschland-26-heimtrikot_-langarmlig/JM1380.html",
+   "bild": "https://assets.adidas.com/images/w_600,f_auto,q_auto/1f9c7ec9b43840c0b89c7cf94f563d98_9366/Deutschland_26_Heimtrikot_langarmlig_Weiss_JM1380_000_plp_model.jpg",
+   "zustand": "neu",
+   "groessen": "gelistet (Bestand unklar)",
+   "gefunden": "2026-12-26",
+   "hinweis": "Art.-Nr. JM1380, −50 %. Tiefstpreis zuletzt 33 €. Zzgl. Versand (Betrag nicht angegeben).",
+   "farbe1": "#ffffff",
+   "farbe2": "#000000",
+   "versand": "zzgl. Versand",
+   "gruppe": "JM1380"
+  },
+  {
+   "id": "adidas-dfb-authentic-auswaerts26-20261226",
+   "titel": "Deutschland Authentic Auswärtstrikot 2026",
+   "verein": "Deutschland",
+   "kategorie": "national",
+   "liga": "Nationalteam",
+   "land": "Nationalteams",
+   "retro": false,
+   "preis": 75,
+   "preisAlt": 150,
+   "shop": "adidas Outlet",
+   "url": "https://www.adidas.de/deutschland-26-authentic-auswartstrikot/JN2070.html",
+   "bild": "https://assets.adidas.com/images/w_600,f_auto,q_auto/fcc238356fca4e6490e02a90e7b6b3c7_9366/Deutschland_26_Authentic_Auswartstrikot_Blau_JN2070_HM4.jpg",
+   "zustand": "neu",
+   "groessen": "gelistet (Bestand unklar)",
+   "gefunden": "2026-12-26",
+   "hinweis": "Authentic, Art.-Nr. JN2070, −50 %. Tiefstpreis zuletzt 45 €. Zzgl. Versand (Betrag nicht angegeben).",
+   "farbe1": "#25315f",
+   "farbe2": "#9cc3e6",
+   "versand": "zzgl. Versand",
+   "gruppe": "JN2070"
+  },
+  {
+   "id": "adidas-dfb-authentic-auswaerts-langarm26-20261226",
+   "titel": "Deutschland Authentic Auswärtstrikot Langarm 2026",
+   "verein": "Deutschland",
+   "kategorie": "national",
+   "liga": "Nationalteam",
+   "land": "Nationalteams",
+   "retro": false,
+   "preis": 112,
+   "preisAlt": 160,
+   "shop": "adidas Outlet",
+   "url": "https://www.adidas.de/deutschland-26-authentic-auswartstrikot_-langarmlig/JM1382.html",
+   "bild": "https://assets.adidas.com/images/w_600,f_auto,q_auto/2376c4e3054b40d083e372dfec222616_9366/Deutschland_26_Authentic_Auswartstrikot_langarmlig_Blau_JM1382_HM1.jpg",
+   "zustand": "neu",
+   "groessen": "gelistet (Bestand unklar)",
+   "gefunden": "2026-12-26",
+   "hinweis": "Authentic, Art.-Nr. JM1382, −30 %. Zzgl. Versand (Betrag nicht angegeben).",
+   "farbe1": "#1d4e89",
+   "farbe2": "#6ec1e4",
+   "versand": "zzgl. Versand",
+   "gruppe": "JM1382"
+  },
+  {
+   "id": "adidas-dfb-ausweich26-20261226",
+   "titel": "Deutschland Ausweichtrikot 2026 (schwarz)",
+   "verein": "Deutschland",
+   "kategorie": "national",
+   "liga": "Nationalteam",
+   "land": "Nationalteams",
+   "retro": false,
+   "preis": 80,
+   "preisAlt": 100,
+   "shop": "adidas Outlet",
+   "url": "https://www.adidas.de/deutschland-26-ausweichtrikot/KS5261.html",
+   "bild": "https://assets.adidas.com/images/w_600,f_auto,q_auto/2d709c95d64448459c2d62670a91fe96_9366/Deutschland_26_Ausweichtrikot_Schwarz_KS5261_000_plp_model.jpg",
+   "zustand": "neu",
+   "groessen": "gelistet (Bestand unklar)",
+   "gefunden": "2026-12-26",
+   "hinweis": "Art.-Nr. KS5261, −20 %. Zzgl. Versand (Betrag nicht angegeben).",
+   "farbe1": "#111111",
+   "farbe2": "#c9a227",
+   "versand": "zzgl. Versand",
+   "gruppe": "KS5261"
+  },
+  {
+   "id": "adidas-dfb-ausweich-langarm26-20261226",
+   "titel": "Deutschland Ausweichtrikot Langarm 2026 (schwarz)",
+   "verein": "Deutschland",
+   "kategorie": "national",
+   "liga": "Nationalteam",
+   "land": "Nationalteams",
+   "retro": false,
+   "preis": 88,
+   "preisAlt": 110,
+   "shop": "adidas Outlet",
+   "url": "https://www.adidas.de/deutschland-26-ausweichtrikot_-langarmlig/KS5182.html",
+   "bild": "https://assets.adidas.com/images/w_600,f_auto,q_auto/9bf49720f53441ae83a9387de5478a6c_9366/Deutschland_26_Ausweichtrikot_langarmlig_Schwarz_KS5182_000_plp_model.jpg",
+   "zustand": "neu",
+   "groessen": "gelistet (Bestand unklar)",
+   "gefunden": "2026-12-26",
+   "hinweis": "Art.-Nr. KS5182, −20 %. Zzgl. Versand (Betrag nicht angegeben).",
+   "farbe1": "#111111",
+   "farbe2": "#c9a227",
+   "versand": "zzgl. Versand",
+   "gruppe": "KS5182"
+  },
+  {
+   "id": "adidas-dfb-auswaerts26-20261226",
+   "titel": "Deutschland Auswärtstrikot 2026",
+   "verein": "Deutschland",
+   "kategorie": "national",
+   "liga": "Nationalteam",
+   "land": "Nationalteams",
+   "retro": false,
+   "preis": 50,
+   "preisAlt": 100,
+   "shop": "adidas Outlet",
+   "url": "https://www.adidas.de/deutschland-26-auswartstrikot/JN2074.html",
+   "bild": "https://assets.adidas.com/images/w_600,f_auto,q_auto/a3eb6fcc22434146abe924050e0a91ad_9366/Deutschland_26_Auswartstrikot_Blau_JN2074_000_plp_model.jpg",
+   "zustand": "neu",
+   "groessen": "gelistet (Bestand unklar)",
+   "gefunden": "2026-12-26",
+   "hinweis": "Art.-Nr. JN2074, −50 %. Tiefstpreis zuletzt 30 €. Zzgl. Versand (Betrag nicht angegeben).",
+   "farbe1": "#25315f",
+   "farbe2": "#9cc3e6",
+   "versand": "zzgl. Versand",
+   "gruppe": "JN2074"
+  },
+  {
+   "id": "adidas-bayern-authentic-ausweich2526-20261226",
+   "titel": "FC Bayern Authentic Ausweichtrikot 25/26",
+   "verein": "FC Bayern München",
+   "kategorie": "bundesliga",
+   "liga": "Bundesliga",
+   "land": "Deutschland",
+   "retro": false,
+   "preis": 75,
+   "preisAlt": 150,
+   "shop": "adidas Outlet",
+   "url": "https://www.adidas.de/fc-bayern-munchen-25-26-authentic-ausweichtrikot/KE6802.html",
+   "bild": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/9b87e68616064dac999e972239f2aca5_9366/FC_Bayern_Munchen_25-26_Authentic_Ausweichtrikot_Schwarz_KE6802_HM1.jpg",
+   "zustand": "neu",
+   "groessen": "gelistet (Bestand unklar)",
+   "gefunden": "2026-12-26",
+   "hinweis": "Authentic, schwarz, Art.-Nr. KE6802, −50 % laut Produktseite. Zzgl. Versand.",
+   "farbe1": "#111111",
+   "farbe2": "#dc052d",
+   "versand": "zzgl. Versand",
+   "gruppe": "KE6802"
+  },
   {
    "id": "puma-stpauli-heim2526-20261225",
    "titel": "FC St. Pauli Heimtrikot 25/26",
@@ -20,7 +416,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "PUMA Art.-Nr. 783063, −49 %. Zzgl. Versand (frei erst ab 50 €). Gladbach Auswärts-/Ausweichtrikot 25/26 dort je 50,95 € (−49 %).",
    "farbe1": "#4e3629",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "zzgl. Versand",
+   "gruppe": "783063"
   },
   {
    "id": "puma-salzburg-heim2526-20261225",
@@ -40,7 +438,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "PUMA Art.-Nr. 779928_01, weiß/rot, −59 %. 30-Tage-Bestpreis 32,95 €. Ausweichtrikot (779938) ebenfalls 40,95 €. Zzgl. Versand (frei ab 50 €).",
    "farbe1": "#ffffff",
-   "farbe2": "#d6001c"
+   "farbe2": "#d6001c",
+   "versand": "zzgl. Versand",
+   "gruppe": "779928"
   },
   {
    "id": "puma-rennes-auswaerts2526-20261225",
@@ -60,7 +460,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "PUMA Art.-Nr. 780222_02, weiß/schwarz, −59 %. Zzgl. Versand (frei erst ab 50 €).",
    "farbe1": "#ffffff",
-   "farbe2": "#000000"
+   "farbe2": "#000000",
+   "versand": "zzgl. Versand",
+   "gruppe": "780222"
   },
   {
    "id": "puma-om-authentic-ausweich2526-20261225",
@@ -80,7 +482,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Authentic (Spielerversion), PUMA Art.-Nr. 779852, −49 %. Versandkostenfrei (über 50 €). Farben ungefähr.",
    "farbe1": "#1b2a4a",
-   "farbe2": "#2fa4e7"
+   "farbe2": "#2fa4e7",
+   "versand": "inkl. Versand",
+   "gruppe": "779852"
   },
   {
    "id": "puma-leipzig-heim2526-20261225",
@@ -100,7 +504,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "PUMA Art.-Nr. 779876, −49 %. Zzgl. Versand (frei erst ab 50 €).",
    "farbe1": "#ffffff",
-   "farbe2": "#dd0741"
+   "farbe2": "#dd0741",
+   "versand": "zzgl. Versand",
+   "gruppe": "779876"
   },
   {
    "id": "puma-leipzig-ausweich2526-20261225",
@@ -120,7 +526,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "PUMA Art.-Nr. 779885_03, schwarz/rot, −70 %. Zzgl. Versand (frei erst ab 50 €, Betrag nicht angegeben).",
    "farbe1": "#111111",
-   "farbe2": "#dd0741"
+   "farbe2": "#dd0741",
+   "versand": "zzgl. Versand",
+   "gruppe": "779885"
   },
   {
    "id": "puma-kiel-auswaerts2526-20261225",
@@ -140,7 +548,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "PUMA Art.-Nr. 785939_01, rot, −55 %. 30-Tage-Bestpreis 36,95 €. Zzgl. Versand (frei erst ab 50 €).",
    "farbe1": "#e30613",
-   "farbe2": "#1d4ea1"
+   "farbe2": "#1d4ea1",
+   "versand": "zzgl. Versand",
+   "gruppe": "785939"
   },
   {
    "id": "puma-gladbach-auswaerts2526-20261225",
@@ -160,7 +570,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "PUMA Art.-Nr. 779764, −49 %. Versandkostenfrei (über 50 €). Ausweichtrikot (779771) ebenfalls 50,95 €. Farben ungefähr.",
    "farbe1": "#1e7b45",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "inkl. Versand",
+   "gruppe": "779764"
   },
   {
    "id": "puma-galatasaray-heim2526-20261225",
@@ -180,7 +592,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "PUMA Art.-Nr. 779809_01, −49 %, über 50 € versandkostenfrei. Auswärts- (779811) und Ausweichtrikot (779813) dort ebenfalls 50,95 €.",
    "farbe1": "#a90432",
-   "farbe2": "#fdb912"
+   "farbe2": "#fdb912",
+   "versand": "inkl. Versand",
+   "gruppe": "779809"
   },
   {
    "id": "nike-tuerkei-heim26-20261225",
@@ -200,7 +614,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Nike Replica, Art.-Nr. IO8852-614. 54,99 € + 5 € Versand (ohne Membership) = −45 %. Authentic dort 79,99 € statt 159,99 €. Preisstand 22.12.",
    "farbe1": "#e30a17",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "inkl. Versand",
+   "gruppe": "IO8852-614"
   },
   {
    "id": "nike-polen-auswaerts26-20261225",
@@ -220,7 +636,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Nike Replica, Art.-Nr. IO8505-625, rot. 54,99 € + 5 € Versand (ohne Membership) = −45 %. Authentic 79,99 €. Preisstand 22.12.",
    "farbe1": "#dc143c",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "inkl. Versand",
+   "gruppe": "IO8505-625"
   },
   {
    "id": "nike-nigeria-heim-authentic26-20261225",
@@ -240,7 +658,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Nike Authentic (Aero-FIT), Art.-Nr. IB5164-302, grün, −50 %. Mit Membership versandfrei, sonst ggf. +5 €. Preisstand 22.12.",
    "farbe1": "#008751",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": null,
+   "gruppe": "IB5164-302"
   },
   {
    "id": "nike-kroatien-heim-authentic26-20261225",
@@ -260,7 +680,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Nike Authentic (Aero-FIT), Art.-Nr. IO8643-100, −50 %. Mit Membership versandfrei, sonst ggf. +5 €. Replica eigener Eintrag (59,99 €). Preisstand 22.12.",
    "farbe1": "#ffffff",
-   "farbe2": "#e30613"
+   "farbe2": "#e30613",
+   "versand": null,
+   "gruppe": "IO8643-100"
   },
   {
    "id": "hummel-broendby-heim2526-20261225",
@@ -280,7 +702,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Offizieller hummel-Shop DE, Art.-Nr. 230900-5312, −50 %. Zzgl. Versand (frei ab 50 € für Mitglieder).",
    "farbe1": "#fde100",
-   "farbe2": "#0055a4"
+   "farbe2": "#0055a4",
+   "versand": "zzgl. Versand",
+   "gruppe": "230900"
   },
   {
    "id": "hertha-h-trikot-langarm2526-20261225",
@@ -300,7 +724,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Castore-Sondertrikot Langarm, Art.-Nr. 250565903, −68 %. Zzgl. Versand (frei ab 80 €), Versand erst ab 04.01.2027. Kurzarm-Version eigener Eintrag (30 €).",
    "farbe1": "#004f9f",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "zzgl. Versand",
+   "gruppe": "hertha bsc h-trikot langarm 25/26 (sondertrikot)"
   },
   {
    "id": "ajax-heim2526-20261225",
@@ -320,7 +746,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Offizieller Vereinsshop (NL, EU), Senior/Herren, adidas. Shopseite zeigt 100,- und 30,- (−70 %), Währung nicht ausgewiesen (vermutlich €) – im Warenkorb prüfen. Zzgl. Versand nach DE.",
    "farbe1": "#ffffff",
-   "farbe2": "#d2122e"
+   "farbe2": "#d2122e",
+   "versand": "zzgl. Versand",
+   "gruppe": "ajax heimtrikot 25/26"
   },
   {
    "id": "adidas-realmadrid-auswaerts2526-20261225",
@@ -340,7 +768,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Art.-Nr. JJ4182, Legend Ink (dunkelblau), −40 %. Tiefstpreis zuletzt 50 €. Zzgl. Versand.",
    "farbe1": "#1b2a4a",
-   "farbe2": "#f5d76e"
+   "farbe2": "#f5d76e",
+   "versand": "zzgl. Versand",
+   "gruppe": "JJ4182"
   },
   {
    "id": "adidas-realmadrid-auswaerts-authentic2526-20261225",
@@ -360,7 +790,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Authentic (Spielerversion), Art.-Nr. JV5920, Legend Ink, −45 %. Replica dort 60 € (eigener Eintrag). Zzgl. Versand.",
    "farbe1": "#1b2a4a",
-   "farbe2": "#f5d76e"
+   "farbe2": "#f5d76e",
+   "versand": "zzgl. Versand",
+   "gruppe": "JV5920"
   },
   {
    "id": "adidas-orlandopirates-ausweich2526-20261225",
@@ -380,7 +812,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Art.-Nr. JI7297, blau, Herren, −50 %. Zzgl. Versand (Betrag nicht angegeben).",
    "farbe1": "#1f4fa0",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "zzgl. Versand",
+   "gruppe": "JI7297"
   },
   {
    "id": "adidas-newcastle-ausweich2526-20261225",
@@ -400,7 +834,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Art.-Nr. JJ2243, Victory Blue/Bahia Orange, Herren, −50 %. Zzgl. Versand (Betrag nicht angegeben).",
    "farbe1": "#1f5fa8",
-   "farbe2": "#f28c28"
+   "farbe2": "#f28c28",
+   "versand": "zzgl. Versand",
+   "gruppe": "JJ2243"
   },
   {
    "id": "adidas-liverpool-auswaerts-langarm2526-20261225",
@@ -420,7 +856,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Art.-Nr. JV6448, weiß, Herren, −50 %. Zzgl. Versand (Betrag nicht angegeben).",
    "farbe1": "#ffffff",
-   "farbe2": "#c8102e"
+   "farbe2": "#c8102e",
+   "versand": "zzgl. Versand",
+   "gruppe": "JV6448"
   },
   {
    "id": "adidas-lagalaxy-heim2627-20261225",
@@ -440,7 +878,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Art.-Nr. JL6810, weiß, Herren, −50 %. Zzgl. Versand (Betrag nicht angegeben).",
    "farbe1": "#ffffff",
-   "farbe2": "#00245d"
+   "farbe2": "#00245d",
+   "versand": "zzgl. Versand",
+   "gruppe": "JL6810"
   },
   {
    "id": "adidas-kopenhagen-auswaerts2526-20261225",
@@ -460,7 +900,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Art.-Nr. JD0218, schwarz, Herren, −45 %. Tiefstpreis zuletzt 40 €. Zzgl. Versand (Betrag nicht angegeben). Farben ungefähr.",
    "farbe1": "#111111",
-   "farbe2": "#4a9fd8"
+   "farbe2": "#4a9fd8",
+   "versand": "zzgl. Versand",
+   "gruppe": "JD0218"
   },
   {
    "id": "adidas-italien-auswaerts-authentic2024-20261225",
@@ -480,7 +922,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Authentic (Spielerversion), Art.-Nr. IN0659, weiß, EM 2024, −50 %. Zzgl. Versand.",
    "farbe1": "#ffffff",
-   "farbe2": "#0064aa"
+   "farbe2": "#0064aa",
+   "versand": "zzgl. Versand",
+   "gruppe": "IN0659"
   },
   {
    "id": "adidas-celtic-ausweich2526-20261225",
@@ -500,7 +944,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Art.-Nr. JI7259, weiß, Herren, −45 %. Zzgl. Versand (Betrag nicht angegeben).",
    "farbe1": "#ffffff",
-   "farbe2": "#0b8a4a"
+   "farbe2": "#0b8a4a",
+   "versand": "zzgl. Versand",
+   "gruppe": "JI7259"
   },
   {
    "id": "adidas-celtic-auswaerts2425-20261225",
@@ -520,7 +966,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Art.-Nr. IU1315, gelb, Herren, −50 %. Zzgl. Versand (Betrag nicht angegeben).",
    "farbe1": "#f5d130",
-   "farbe2": "#0b5d3b"
+   "farbe2": "#0b5d3b",
+   "versand": "zzgl. Versand",
+   "gruppe": "IU1315"
   },
   {
    "id": "adidas-asrom-ausweich2526-20261225",
@@ -540,7 +988,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Art.-Nr. JJ4185, weiß, −45 %. Tiefstpreis zuletzt 40 €. Zzgl. Versand (Betrag nicht angegeben).",
    "farbe1": "#ffffff",
-   "farbe2": "#8e1f2f"
+   "farbe2": "#8e1f2f",
+   "versand": "zzgl. Versand",
+   "gruppe": "JJ4185"
   },
   {
    "id": "adidas-asrom-auswaerts2526-20261225",
@@ -560,7 +1010,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "Art.-Nr. JJ4187, Crew Orange, Herren, −51 %. Zzgl. Versand (Betrag nicht angegeben).",
    "farbe1": "#f47b20",
-   "farbe2": "#8e1f2f"
+   "farbe2": "#8e1f2f",
+   "versand": "zzgl. Versand",
+   "gruppe": "JJ4187"
   },
   {
    "id": "11ts-lask-auswaerts2526-20261225",
@@ -580,7 +1032,9 @@
    "gefunden": "2026-12-25",
    "hinweis": "adidas, schwarz, −55 %. Zzgl. Versand (frei ab 50 €). Seite zeigt teils „Nicht mehr verfügbar“ – Größe L/XL im Shop prüfen.",
    "farbe1": "#111111",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "zzgl. Versand",
+   "gruppe": "lask auswärtstrikot 25/26"
   },
   {
    "id": "sportspar-leipzig-auswaerts2526-20261224",
@@ -600,7 +1054,9 @@
    "gefunden": "2026-12-24",
    "hinweis": "PUMA Art.-Nr. 779881-05, 29,99 € + 4,95 € Versand (unter 60 €) = 34,94 €, −65 %. Laut snipz (17.12.) XMAS-Sale, einzelne Größen schon weg.",
    "farbe1": "#0c2043",
-   "farbe2": "#dd0741"
+   "farbe2": "#dd0741",
+   "versand": "inkl. Versand",
+   "gruppe": "779881"
   },
   {
    "id": "hertha-h-trikot2526-20261224",
@@ -620,7 +1076,9 @@
    "gefunden": "2026-12-24",
    "hinweis": "Castore-Sondertrikot, −70 %. Preisstand der Shopseite 21.12. Zzgl. Versand (frei ab 80 €), Versand erst ab 04.01.2027. Ausweichtrikot 25/26 (30 €) ist in L/XL ausverkauft.",
    "farbe1": "#004f9f",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "zzgl. Versand",
+   "gruppe": "hertha bsc h-trikot 25/26 (sondertrikot)"
   },
   {
    "id": "hertha-auswaerts-pro2526-20261224",
@@ -640,7 +1098,9 @@
    "gefunden": "2026-12-24",
    "hinweis": "Castore Profi-Version, Art.-Nr. 250510904, −60 %. Zzgl. Versand (frei ab 80 €). Shop versendet erst wieder ab 04.01.2027.",
    "farbe1": "#ffffff",
-   "farbe2": "#7ab8e8"
+   "farbe2": "#7ab8e8",
+   "versand": "zzgl. Versand",
+   "gruppe": "hertha bsc auswärtstrikot pro 25/26 (authentic)"
   },
   {
    "id": "footlocker-stpauli-heim2627-20261224",
@@ -660,7 +1120,9 @@
    "gefunden": "2026-12-24",
    "hinweis": "PUMA Replica, aktuelle Saison. 50 € + 4,99 € Versand; mit FLX-Mitgliedschaft versandfrei = 50 € (−55 %). 30-Tage-Tiefstpreis vorher 85 €.",
    "farbe1": "#4e3629",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "inkl. Versand",
+   "gruppe": "fc st. pauli heimtrikot 26/27"
   },
   {
    "id": "footlocker-italien-auswaerts26-20261224",
@@ -680,7 +1142,9 @@
    "gefunden": "2026-12-24",
    "hinweis": "adidas, Aero Blue. 45 € + 4,99 € Versand; mit FLX-Mitgliedschaft versandfrei = 45 € (−55 %).",
    "farbe1": "#a9d4ea",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "inkl. Versand",
+   "gruppe": "KC8704"
   },
   {
    "id": "footlocker-bvb-auswaerts2627-20261224",
@@ -700,7 +1164,9 @@
    "gefunden": "2026-12-24",
    "hinweis": "PUMA Replica, aktuelle Saison. 45 € + 4,99 € Versand; mit kostenloser FLX-Mitgliedschaft versandfrei = 45 € (−55 %). 30-Tage-Tiefstpreis vorher 75 €.",
    "farbe1": "#000000",
-   "farbe2": "#fde100"
+   "farbe2": "#fde100",
+   "versand": "inkl. Versand",
+   "gruppe": "borussia dortmund auswärtstrikot 26/27"
   },
   {
    "id": "dfbfanshop-dfb-ausweich-schwarz26-20261224",
@@ -720,7 +1186,9 @@
    "gefunden": "2026-12-24",
    "hinweis": "Schwarzes adidas-Abschiedstrikot, Kurzarm. 70 € im Final Sale, mit Code EXTRA15 (heute auf der Shopseite) ca. 59,50 € = −40 % – Preis im Warenkorb prüfen. Zzgl. Versand.",
    "farbe1": "#111111",
-   "farbe2": "#c9a227"
+   "farbe2": "#c9a227",
+   "versand": "zzgl. Versand",
+   "gruppe": "KS5261"
   },
   {
    "id": "bfc-heim2526-20261224",
@@ -740,7 +1208,9 @@
    "gefunden": "2026-12-24",
    "hinweis": "JAKO Spielertrikot, Art.-Nr. NEW-178, 39,90 € (−43 %) + 5,90 € Versand = 45,80 €. Offizieller Vereinsshop, Restposten Vorsaison.",
    "farbe1": "#7b1e2b",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "inkl. Versand",
+   "gruppe": "bfc dynamo heimtrikot 25/26"
   },
   {
    "id": "adidas-liverpool-ausweich-langarm2526-20261224",
@@ -760,7 +1230,9 @@
    "gefunden": "2026-12-24",
    "hinweis": "Art.-Nr. JV6464, Herren, −50 %. Zzgl. Versand (Betrag nicht angegeben). Farben ungefähr.",
    "farbe1": "#2b2b2b",
-   "farbe2": "#d9d9d9"
+   "farbe2": "#d9d9d9",
+   "versand": "zzgl. Versand",
+   "gruppe": "JV6464"
   },
   {
    "id": "adidas-intermiami-heim2526-20261224",
@@ -780,7 +1252,9 @@
    "gefunden": "2026-12-24",
    "hinweis": "Art.-Nr. JJ1392, Easy Pink, −45 %. Zzgl. Versand (Betrag nicht angegeben).",
    "farbe1": "#f7b5cd",
-   "farbe2": "#000000"
+   "farbe2": "#000000",
+   "versand": "zzgl. Versand",
+   "gruppe": "JJ1392"
   },
   {
    "id": "picksport-dfb-retro1990-auswaerts-20261223",
@@ -800,7 +1274,9 @@
    "gefunden": "2026-12-23",
    "hinweis": "Offizielle adidas-Neuauflage (KD3999), 29,99 € + 5,99 € Versand = 35,98 €, −67 % zur UVP. Deal-Post auf snipz vom 23.12.2026. Deutlich günstiger als adidas Outlet (55 €) und 11teamsports (65,97 €).",
    "farbe1": "#2e9a5a",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "inkl. Versand",
+   "gruppe": "KD3999"
   },
   {
    "id": "picksport-benfica-third2425-20261223",
@@ -820,7 +1296,9 @@
    "gefunden": "2026-12-23",
    "hinweis": "adidas Art.-Nr. JJ5114, grau. 49,99 € + 5,99 € Versand (frei ab 89 €) = −44 %. M und L ausverkauft, nur noch 2 Stück.",
    "farbe1": "#b8bcc2",
-   "farbe2": "#e1251b"
+   "farbe2": "#e1251b",
+   "versand": "inkl. Versand",
+   "gruppe": "JJ5114"
   },
   {
    "id": "footstore-strasbourg-heim2627-20261223",
@@ -840,7 +1318,9 @@
    "gefunden": "2026-12-23",
    "hinweis": "adidas, aktuelle Saison, −45 %. Französischer Shop (EU), zzgl. Versand nach DE – Kosten beim Checkout prüfen.",
    "farbe1": "#0055a4",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "zzgl. Versand",
+   "gruppe": "rc strasbourg heimtrikot 26/27"
   },
   {
    "id": "footstore-om-heim2627-20261223",
@@ -860,7 +1340,9 @@
    "gefunden": "2026-12-23",
    "hinweis": "PUMA, aktuelle Saison, −45 %. Französischer Shop (EU), zzgl. Versand nach DE – Kosten beim Checkout prüfen.",
    "farbe1": "#ffffff",
-   "farbe2": "#2fa4e7"
+   "farbe2": "#2fa4e7",
+   "versand": "zzgl. Versand",
+   "gruppe": "olympique marseille heimtrikot 26/27"
   },
   {
    "id": "footstore-monaco-heim2627-20261223",
@@ -880,7 +1362,9 @@
    "gefunden": "2026-12-23",
    "hinweis": "Mizuno, aktuelle Saison, −45 %. Französischer Shop (EU), zzgl. Versand nach DE – Kosten beim Checkout prüfen.",
    "farbe1": "#e30613",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "zzgl. Versand",
+   "gruppe": "as monaco heimtrikot 26/27"
   },
   {
    "id": "footlocker-liverpool-auswaerts2627-20261223",
@@ -900,7 +1384,9 @@
    "gefunden": "2026-12-23",
    "hinweis": "Aktuelle Saison, Replica. 45 € + 4,99 € Versand; mit FLX-Mitgliedschaft versandfrei = 45 € (−55 %). Niedrigster 30-Tage-Preis vorher 75 €. Farben ungefähr.",
    "farbe1": "#c8102e",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "inkl. Versand",
+   "gruppe": "fc liverpool auswärtstrikot 26/27"
   },
   {
    "id": "footlocker-juventus-heim2627-20261223",
@@ -920,7 +1406,9 @@
    "gefunden": "2026-12-23",
    "hinweis": "Aktuelle Saison, Replica. 45 € + 4,99 € Versand; mit (kostenloser) FLX-Mitgliedschaft versandfrei = 45 € (−55 %).",
    "farbe1": "#000000",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "inkl. Versand",
+   "gruppe": "juventus heimtrikot 26/27"
   },
   {
    "id": "clubbrugge-heim2526-20261223",
@@ -940,7 +1428,9 @@
    "gefunden": "2026-12-23",
    "hinweis": "Castore, offizieller Vereinsshop, −40 %. Auswärts- und Ausweichtrikot ebenfalls 54 €. Versand ins Ausland möglich, Kosten erst beim Checkout (zzgl. Versand).",
    "farbe1": "#0057b8",
-   "farbe2": "#000000"
+   "farbe2": "#000000",
+   "versand": "zzgl. Versand",
+   "gruppe": "club brügge heimtrikot 25/26"
   },
   {
    "id": "adidas-frankfurt-auswaerts2526-20261223",
@@ -960,7 +1450,9 @@
    "gefunden": "2026-12-23",
    "hinweis": "Art.-Nr. KK6437, weiß, −50 %. Zzgl. Versand (Betrag nicht angegeben).",
    "farbe1": "#ffffff",
-   "farbe2": "#e1000f"
+   "farbe2": "#e1000f",
+   "versand": "zzgl. Versand",
+   "gruppe": "KK6437"
   },
   {
    "id": "adidas-dfb-retro1994-heim-20261223",
@@ -980,7 +1472,9 @@
    "gefunden": "2026-12-23",
    "hinweis": "Offizielle adidas-Neuauflage, Art.-Nr. JN3705, −50 %. Zzgl. Versand (Betrag nicht angegeben).",
    "farbe1": "#ffffff",
-   "farbe2": "#000000"
+   "farbe2": "#000000",
+   "versand": "zzgl. Versand",
+   "gruppe": "JN3705"
   },
   {
    "id": "adidas-dfb-retro1994-auswaerts-20261223",
@@ -1000,7 +1494,9 @@
    "gefunden": "2026-12-23",
    "hinweis": "Offizielle adidas-Neuauflage, Art.-Nr. JZ6941, −60 %. Laut adidas kostenlose Versandoptionen (Bedingungen nicht genannt), sonst zzgl. Versand.",
    "farbe1": "#1e7b45",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "zzgl. Versand",
+   "gruppe": "JZ6941"
   },
   {
    "id": "adidas-dfb-retro1990-auswaerts-20261223",
@@ -1020,7 +1516,9 @@
    "gefunden": "2026-12-23",
    "hinweis": "Offizielle adidas-Neuauflage, Art.-Nr. KD3999, −50 %. Bei PickSport jetzt nur 35,98 € inkl. Versand (eigener Eintrag, snipz 23.12.). Zzgl. Versand.",
    "farbe1": "#2e9a5a",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "zzgl. Versand",
+   "gruppe": "KD3999"
   },
   {
    "id": "adidas-dfb-authentic-heim26-20261223",
@@ -1040,7 +1538,9 @@
    "gefunden": "2026-12-23",
    "hinweis": "Authentic, Art.-Nr. JN2066, −55 %. Tiefstpreis zuletzt 45 €, evtl. fällt er wieder. Zzgl. Versand (Betrag nicht angegeben).",
    "farbe1": "#ffffff",
-   "farbe2": "#000000"
+   "farbe2": "#000000",
+   "versand": "zzgl. Versand",
+   "gruppe": "JN2066"
   },
   {
    "id": "adidas-besiktas-heim2526-20261223",
@@ -1060,7 +1560,9 @@
    "gefunden": "2026-12-23",
    "hinweis": "Art.-Nr. JD1418, weiß, −50 %. Tiefstpreis zuletzt 40 €. Zzgl. Versand (Betrag nicht angegeben).",
    "farbe1": "#ffffff",
-   "farbe2": "#000000"
+   "farbe2": "#000000",
+   "versand": "zzgl. Versand",
+   "gruppe": "JD1418"
   },
   {
    "id": "adidas-bayern-auswaerts2526-20261223",
@@ -1080,7 +1582,9 @@
    "gefunden": "2026-12-23",
    "hinweis": "Art.-Nr. JJ2143, weiß, −40 % (Preisstand 19.12., Tiefstpreis zuletzt 50 €). Zzgl. Versand.",
    "farbe1": "#ffffff",
-   "farbe2": "#dc052d"
+   "farbe2": "#dc052d",
+   "versand": "zzgl. Versand",
+   "gruppe": "JJ2143"
   },
   {
    "id": "11ts-dfb-authentic-heim-langarm26-20261223",
@@ -1100,7 +1604,9 @@
    "gefunden": "2026-12-23",
    "hinweis": "Authentic (Spielerversion), Art.-Nr. JM1336, −55 %. Seite zeigt „versandkostenfrei“, Preisangabe „zzgl. evtl. Versand“ – im Warenkorb prüfen. Auch auf fussballnationalmannschaft.net (16.12.) genannt.",
    "farbe1": "#ffffff",
-   "farbe2": "#000000"
+   "farbe2": "#000000",
+   "versand": "inkl. Versand",
+   "gruppe": "JM1336"
   },
   {
    "id": "11ts-dfb-authentic-auswaerts-langarm26-20261223",
@@ -1120,7 +1626,9 @@
    "gefunden": "2026-12-23",
    "hinweis": "Authentic (Spielerversion), Art.-Nr. JM1382, −55 % (adidas Outlet verlangt dafür 112 €). Versand laut Seite kostenfrei, im Warenkorb prüfen.",
    "farbe1": "#1d4e89",
-   "farbe2": "#6ec1e4"
+   "farbe2": "#6ec1e4",
+   "versand": "inkl. Versand",
+   "gruppe": "JM1382"
   },
   {
    "id": "puma-stpauli-ausweich2526-20261222",
@@ -1140,7 +1648,9 @@
    "gefunden": "2026-12-22",
    "hinweis": "PUMA Art.-Nr. 783074_03, −49 %. Zzgl. Versand (frei ab 50 €). 30-Tage-Bestpreis 36,95 €. Nicht dasselbe wie das braune Fourth-Trikot bei SportSpar.",
    "farbe1": "#000000",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "zzgl. Versand",
+   "gruppe": "783074"
   },
   {
    "id": "puma-heidenheim-heim2526-20261222",
@@ -1160,7 +1670,9 @@
    "gefunden": "2026-12-22",
    "hinweis": "PUMA Art.-Nr. 785889_01, −45 %. Zzgl. Versand (erst ab 50 € frei).",
    "farbe1": "#d6001c",
-   "farbe2": "#7a0c1c"
+   "farbe2": "#7a0c1c",
+   "versand": "zzgl. Versand",
+   "gruppe": "785889"
   },
   {
    "id": "puma-gladbach-heim2526-20261222",
@@ -1180,7 +1692,9 @@
    "gefunden": "2026-12-22",
    "hinweis": "PUMA Art.-Nr. 779757_01, −59 %. Zzgl. Versand (frei ab 50 €). 30-Tage-Bestpreis war 28,95 €, evtl. fällt er wieder.",
    "farbe1": "#f4f1e8",
-   "farbe2": "#000000"
+   "farbe2": "#000000",
+   "versand": "zzgl. Versand",
+   "gruppe": "779757"
   },
   {
    "id": "puma-girona-heim2526-20261222",
@@ -1200,7 +1714,9 @@
    "gefunden": "2026-12-22",
    "hinweis": "PUMA Art.-Nr. 783021_01, −59 %. Zzgl. Versand (frei ab 50 €). 30-Tage-Bestpreis 33,95 €.",
    "farbe1": "#ffffff",
-   "farbe2": "#d2001f"
+   "farbe2": "#d2001f",
+   "versand": "zzgl. Versand",
+   "gruppe": "783021"
   },
   {
    "id": "nike-nigeria-auswaerts26-20261222",
@@ -1220,7 +1736,9 @@
    "gefunden": "2026-12-22",
    "hinweis": "Nike Replica, Art.-Nr. IB5376-100. 54,99 € + 5 € Versand (ohne Membership) = −45 %. Auch Polen/Türkei 2026 Replica für 54,99 € im Nike-Sale.",
    "farbe1": "#ffffff",
-   "farbe2": "#4be38a"
+   "farbe2": "#4be38a",
+   "versand": "inkl. Versand",
+   "gruppe": "IB5376-100"
   },
   {
    "id": "nike-kroatien-heim26-20261222",
@@ -1240,7 +1758,9 @@
    "gefunden": "2026-12-22",
    "hinweis": "Nike Replica, Art.-Nr. IO8621-100. 54,99 € + 5 € Versand (ohne Membership, mit Membership frei ab 50 €) = −45 %. Authentic dort 79,99 € statt 159,99 €.",
    "farbe1": "#ffffff",
-   "farbe2": "#e30613"
+   "farbe2": "#e30613",
+   "versand": "inkl. Versand",
+   "gruppe": "IO8621-100"
   },
   {
    "id": "dfbfanshop-dfb-ausweich-langarm-schwarz-20261222",
@@ -1260,7 +1780,9 @@
    "gefunden": "2026-12-22",
    "hinweis": "Schwarzes adidas-Abschiedstrikot Langarm, 72 € im Final Sale, mit Code EXTRA15 ca. 61,20 € (−44 %) – Preis im Warenkorb prüfen. Link ist der Bericht mit Shop-Link. Kurzarm-Version eigener Eintrag (59,50 €). Zzgl. Versand.",
    "farbe1": "#111111",
-   "farbe2": "#c9a227"
+   "farbe2": "#c9a227",
+   "versand": "zzgl. Versand",
+   "gruppe": "KS5182"
   },
   {
    "id": "11ts-dfb-heim-langarm26-20261222",
@@ -1280,7 +1802,9 @@
    "gefunden": "2026-12-22",
    "hinweis": "adidas Art.-Nr. JM1380, −55 %. Zzgl. Versand (versandkostenfrei ab 50 €). Bei sportdeal24 49,99 €.",
    "farbe1": "#ffffff",
-   "farbe2": "#000000"
+   "farbe2": "#000000",
+   "versand": "zzgl. Versand",
+   "gruppe": "JM1380"
   },
   {
    "id": "sportspar-bvb-heim2526-20261221",
@@ -1300,7 +1824,9 @@
    "gefunden": "2026-12-21",
    "hinweis": "PUMA Art.-Nr. 946437-01, −62 %. 37,94 € inkl. Versand laut mein-deal (21.12.), Rückversand auf eigene Kosten. Auswärtstrikot laut mydealz ähnlich günstig.",
    "farbe1": "#fde100",
-   "farbe2": "#000000"
+   "farbe2": "#000000",
+   "versand": "inkl. Versand",
+   "gruppe": "946437"
   },
   {
    "id": "11ts-dfb-retro1990-auswaerts-20261221",
@@ -1320,7 +1846,9 @@
    "gefunden": "2026-12-21",
    "hinweis": "Offizielle adidas-Neuauflage, Art.-Nr. KD3999, −40 %. Günstiger bei PickSport (35,98 € inkl. Versand) und adidas Outlet (55 €), jeweils eigener Eintrag. Link ist der AT-Shop (gleicher Euro-Preis).",
    "farbe1": "#2e9a5a",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "inkl. Versand",
+   "gruppe": "KD3999"
   },
   {
    "id": "11ts-dfb-authentic-auswaerts26-20261221",
@@ -1340,7 +1868,9 @@
    "gefunden": "2026-12-21",
    "hinweis": "Authentic, adidas Art.-Nr. JN2070, −55 %, versandkostenfrei. Langarm-Authentic (JM1382) gibt es dort für 71,97 € statt 159,95 €.",
    "farbe1": "#25315f",
-   "farbe2": "#9cc3e6"
+   "farbe2": "#9cc3e6",
+   "versand": "inkl. Versand",
+   "gruppe": "JN2070"
   },
   {
    "id": "11ts-dfb-auswaerts26-20261221",
@@ -1360,7 +1890,9 @@
    "gefunden": "2026-12-21",
    "hinweis": "adidas Art.-Nr. JN2074, −55 %. Zzgl. Versand (versandkostenfrei ab 50 €). Letztes adidas-DFB-Auswärtstrikot.",
    "farbe1": "#25315f",
-   "farbe2": "#9cc3e6"
+   "farbe2": "#9cc3e6",
+   "versand": "zzgl. Versand",
+   "gruppe": "JN2074"
   },
   {
    "id": "picksport-psg-ausweich-20261220",
@@ -1380,7 +1912,9 @@
    "gefunden": "2026-12-20",
    "hinweis": "Nike Art.-Nr. DJ7682-078, Saison auf der Seite nicht genannt (ältere Kollektion). 39,99 € + 5,99 € Versand (frei ab 89 €). L ausverkauft.",
    "farbe1": "#c8c9cb",
-   "farbe2": "#004170"
+   "farbe2": "#004170",
+   "versand": "inkl. Versand",
+   "gruppe": "DJ7682-078"
   },
   {
    "id": "picksport-benfica-heim2425-20261220",
@@ -1400,7 +1934,9 @@
    "gefunden": "2026-12-20",
    "hinweis": "adidas Art.-Nr. JJ5110. 49,99 € + 5,99 € Versand (frei ab 89 €) = −44 %. XL ausverkauft, nur noch wenige Stück.",
    "farbe1": "#e1251b",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "inkl. Versand",
+   "gruppe": "JJ5110"
   },
   {
    "id": "decathlon-union-heim2526-20261220",
@@ -1420,7 +1956,9 @@
    "gefunden": "2026-12-20",
    "hinweis": "Union-Treffer: −60 %, Art.-Nr. JL3367, über Decathlon-Marktplatz direkt von adidas AG (am 23.12. weiter 40 €, S–3XL gelistet). Auf adidas.de inzwischen wieder 50 €. Zzgl. Versand (Betrag nicht angegeben).",
    "farbe1": "#d4021d",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "zzgl. Versand",
+   "gruppe": "JL3367"
   },
   {
    "id": "adidas-union-fourth2526-20261220",
@@ -1440,7 +1978,9 @@
    "gefunden": "2026-12-20",
    "hinweis": "Union-Treffer: adidas.de am 25.12. wieder 60 € statt 100 € (−40 %, war zeitweise 40 €), Art.-Nr. KL6593, weiß. Zzgl. Versand (Betrag nicht angegeben).",
    "farbe1": "#ffffff",
-   "farbe2": "#d4021d"
+   "farbe2": "#d4021d",
+   "versand": "zzgl. Versand",
+   "gruppe": "KL6593"
   },
   {
    "id": "adidas-union-auswaerts2526-20261220",
@@ -1460,7 +2000,9 @@
    "gefunden": "2026-12-20",
    "hinweis": "Union-Treffer: −50 % ggü. UVP, Art.-Nr. JL3370, grün. Zzgl. Versand (Betrag nicht angegeben).",
    "farbe1": "#1e6b3c",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "zzgl. Versand",
+   "gruppe": "JL3370"
   },
   {
    "id": "sportspar-stpauli-ausweich-20261219",
@@ -1480,7 +2022,9 @@
    "gefunden": "2026-12-19",
    "hinweis": "PUMA, Art.-Nr. 783079-04. 27,99 € + 4,95 € Versand (unter 60 €) = 32,94 € (laut snipz 17.12.). Nur noch M und L.",
    "farbe1": "#4e3629",
-   "farbe2": "#ffffff"
+   "farbe2": "#ffffff",
+   "versand": "inkl. Versand",
+   "gruppe": "783079"
   },
   {
    "id": "sportspar-marseille-authentic-heim-20261219",
@@ -1500,7 +2044,9 @@
    "gefunden": "2026-12-19",
    "hinweis": "PUMA Authentic, Art.-Nr. 775271-01, Promo-Ausführung ohne Brustsponsor. 32,99 € + 4,95 € Versand (unter 60 €) = 37,94 €, −73 %.",
    "farbe1": "#ffffff",
-   "farbe2": "#2faee0"
+   "farbe2": "#2faee0",
+   "versand": "inkl. Versand",
+   "gruppe": "775271"
   },
   {
    "id": "dfbfanshop-deutschland-heim26-20261219",
@@ -1520,7 +2066,9 @@
    "gefunden": "2026-12-19",
    "hinweis": "Final Sale, letztes adidas-DFB-Trikot. Jetzt Code EXTRA15 (statt EXTRA10): laut mydealz 35,70 €, evtl. etwas günstiger – Preis im Warenkorb prüfen. Shopseite listet S–4XL, Bestand je Größe unklar (Bericht 21.12.: nur S und XL). Zzgl. Versand.",
    "farbe1": "#ffffff",
-   "farbe2": "#000000"
+   "farbe2": "#000000",
+   "versand": "zzgl. Versand",
+   "gruppe": "KD8363"
   }
  ]
 }

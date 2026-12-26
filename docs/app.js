@@ -10,12 +10,15 @@ const heute = () => new Date().toLocaleDateString("sv-SE");
 const lesen = (k, sonst) => { try { return JSON.parse(localStorage.getItem(k)) ?? sonst; } catch { return sonst; } };
 const merken = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* privater Modus: gilt dann nur bis zum Schließen */ } };
 
+// Gleiches Trikot in mehreren Shops hat dieselbe gruppe.
+function schluessel(d) { return d.gruppe || d.id; }
 const LEER = { liga: "", groesse: "", zustand: "", max: 100, sort: "neu" };
 const Z = {
   deals: [], tag: "", tab: "deals", gruppe: "", q: "",
   f: { ...LEER, ...lesen("filter", {}) },
-  herz: new Map(lesen("merkliste", []).map(d => [d.id, d])),
+  herz: new Map(lesen("merkliste", []).map(d => [schluessel(d), d])),
   weg: new Set(lesen("ausgeblendet", [])),
+  offen: new Set(),
 };
 
 const GRUPPEN = [["", "Alle"], ["bundesliga", "Deutschland"], ["international", "International"], ["national", "Nationalteams"]];
@@ -42,25 +45,40 @@ const passt = d => { const g = groessenVon(d.groessen); return !Z.f.groesse || !
 
 const trikot = d => `<svg class="trikot" viewBox="-22 -6 144 144" aria-hidden="true"><path d="M30 0Q50 14 70 0L98 12l20 30-22 12-6-8v82q-40 6-80 0V46l-6 8-22-12L2 12z" fill="${farbe(d.farbe1, "#c5cddb")}" stroke="rgba(18,33,63,.25)" stroke-width="2"/><path d="M30 0Q50 14 70 0l-6-2q-14 10-28 0zM-18 42L2 12l5 5-19 29zM118 42L98 12l-5 5 19 29z" fill="${farbe(d.farbe2, "#12213f")}"/></svg>`;
 const foto = d => `<span class="bild">${trikot(d)}${/^https:\/\//.test(d.bild || "") ? `<img src="${esc(d.bild)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ""}<span class="schild">${euro(d.preis)}</span></span>`;
-const herzKnopf = d => `<button class="herz" type="button" data-herz="${esc(d.id)}" aria-pressed="${Z.herz.has(d.id)}" aria-label="${esc(d.titel)} merken">${HERZ}</button>`;
+const herzKnopf = d => `<button class="herz" type="button" data-herz="${esc(d.id)}" aria-pressed="${Z.herz.has(schluessel(d))}" aria-label="${esc(d.titel)} merken">${HERZ}</button>`;
+
+// Fasst Angebote zu Trikots zusammen: das günstigste vorne, alle Shops in „angebote“.
+function gruppieren(deals) {
+  const g = new Map();
+  for (const d of deals) { const k = schluessel(d); g.has(k) ? g.get(k).push(d) : g.set(k, [d]); }
+  return [...g.values()].map(a => {
+    const angebote = [...a].sort((x, y) => x.preis - y.preis);
+    return { ...angebote[0], angebote };
+  });
+}
+const angeboteVon = d => gruppieren(Z.deals.filter(x => schluessel(x) === schluessel(d)))[0]?.angebote || [];
+
+const shopListe = angebote => `<ul class="shops">${angebote.map(d => `<li><a href="${/^https:\/\//.test(d.url) ? esc(d.url) : "#"}" target="_blank" rel="noopener noreferrer"><span>${esc(d.shop)}${d.versand ? `<small>${esc(d.versand)}</small>` : ""}</span><b>${euro(d.preis)}</b></a></li>`).join("")}</ul>`;
 
 function karte(d) {
-  const p = rabatt(d), fort = Z.tab === "merkliste" && !Z.deals.some(x => x.id === d.id);
+  const p = rabatt(d), fort = !d.angebote, n = d.angebote?.length || 1;
   return `<article class="karte"><button class="auf" type="button" data-auf="${esc(d.id)}">${foto(d)}<h3>${esc(d.titel)}</h3>
     <p>${p ? `<s>${euro(d.preisAlt)}</s> −${p} %` : d.zustand === "gebraucht" ? "Gebraucht" : "Neuware"}</p>
-    <p>${fort ? "Nicht mehr im Angebot" : `${d.gefunden === Z.tag ? '<span class="neu">Neu</span> bei ' : ""}${esc(d.shop)}`}</p></button>${herzKnopf(d)}</article>`;
+    <p>${fort ? "Nicht mehr im Angebot" : `${d.gefunden === Z.tag ? '<span class="neu">Neu</span> bei ' : ""}${esc(d.shop)}`}</p></button>${herzKnopf(d)}
+    ${n > 1 ? `<details class="mehr" data-gruppe-offen="${esc(schluessel(d))}"${Z.offen.has(schluessel(d)) ? " open" : ""}><summary>In ${n} Shops</summary>${shopListe(d.angebote)}</details>` : ""}</article>`;
 }
 
 // ohneFilter: nur Reiter, Bereich und Suche. Daraus entsteht auch die Liga-Liste.
 function auswahl(ohneFilter) {
-  if (Z.tab === "merkliste") return [...Z.herz.values()].map(d => Z.deals.find(x => x.id === d.id) || d);
+  if (Z.tab === "merkliste") return [...Z.herz.values()].map(d => gruppieren(angeboteVon(d))[0] || d);
   const worte = Z.q.toLowerCase().split(/\s+/).filter(Boolean), f = Z.f;
-  const r = Z.deals.filter(d => {
-    if (Z.weg.has(d.id) || (Z.tab === "retro" && !d.retro) || (Z.gruppe && d.kategorie !== Z.gruppe)) return false;
+  const r = gruppieren(Z.deals.filter(d => {
+    if (Z.weg.has(d.id) || Z.weg.has(schluessel(d)) || (Z.tab === "retro" && !d.retro) || (Z.gruppe && d.kategorie !== Z.gruppe)) return false;
     const text = [d.titel, d.verein, d.liga, d.land, d.shop].join(" ").toLowerCase();
     if (!worte.every(w => text.includes(w))) return false;
     return ohneFilter || ((!f.liga || d.liga === f.liga) && (!f.zustand || d.zustand === f.zustand) && (f.max >= 100 || d.preis <= f.max) && passt(d));
-  });
+  }));
+  if (f.sort === "neu") r.sort((a, b) => String(b.gefunden).localeCompare(String(a.gefunden)));
   if (f.sort === "preis") r.sort((a, b) => a.preis - b.preis);
   if (f.sort === "rabatt") r.sort((a, b) => rabatt(b) - rabatt(a));
   return r;
@@ -105,17 +123,18 @@ function filterZeichnen() {
 function filterSetzen(feld, wert) { Z.f[feld] = wert; merken("filter", Z.f); filterZeichnen(); zeichnen(); }
 function allesLeeren() { Z.f = { ...LEER }; Z.q = $("q").value = ""; Z.gruppe = ""; merken("filter", Z.f); filterZeichnen(); zeichnen(); }
 
-const finde = id => Z.deals.find(d => d.id === id) || Z.herz.get(id);
+const finde = id => Z.deals.find(d => d.id === id) || [...Z.herz.values()].find(d => d.id === id);
 function detail(id) {
   const d = finde(id); if (!d) return;
-  const p = rabatt(d), url = /^https:\/\//.test(d.url) ? d.url : "";
+  const p = rabatt(d), url = /^https:\/\//.test(d.url) ? d.url : "", angebote = angeboteVon(d), an = Z.herz.has(schluessel(d));
   const zeilen = [["Größen", d.groessen], ["Zustand", d.zustand === "gebraucht" ? "Gebraucht" : "Neu"], ["Liga", d.liga], ["Gefunden", datum(d.gefunden)]].filter(z => z[1]);
   $("detail").innerHTML = `<div class="detail"><button class="zu" type="button" data-tat="zu" aria-label="Schließen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>${foto(d)}<div class="text">
     <h2>${esc(d.titel)}</h2>${p ? `<p><s>${euro(d.preisAlt)}</s> −${p} %</p>` : ""}${d.hinweis ? `<p>${esc(d.hinweis)}</p>` : ""}
     <dl class="daten">${zeilen.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join("")}</dl>
     <div class="taten">${url ? `<a class="knopf haupt" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Bei ${esc(d.shop)} ansehen</a>` : ""}
-    <button class="knopf" type="button" data-herz="${esc(id)}" data-text aria-pressed="${Z.herz.has(id)}">${Z.herz.has(id) ? "Gemerkt" : "Merken"}</button>
+    <button class="knopf" type="button" data-herz="${esc(id)}" data-text aria-pressed="${an}">${an ? "Gemerkt" : "Merken"}</button>
     <button class="knopf" type="button" data-teilen="${esc(id)}">Teilen</button></div>
+    ${angebote.length > 1 ? `<details class="mehr" open><summary>Alle ${angebote.length} Shops mit diesem Trikot</summary>${shopListe(angebote)}</details>` : ""}
     <button class="textknopf" type="button" data-weg="${esc(id)}">Dieses Trikot ausblenden</button>
     <p class="warnung">Preis und Größe können sich ändern. Prüfe beides im Shop.</p></div></div>`;
   if (!$("detail").open) $("detail").showModal();
@@ -139,9 +158,10 @@ document.addEventListener("click", e => {
   const s = b.dataset;
   if (s.herz) {
     const d = finde(s.herz); if (!d) return;
-    Z.herz.has(d.id) ? Z.herz.delete(d.id) : Z.herz.set(d.id, d);
+    const k = schluessel(d);
+    Z.herz.has(k) ? Z.herz.delete(k) : Z.herz.set(k, d);
     merken("merkliste", [...Z.herz.values()]);
-    const an = Z.herz.has(d.id);
+    const an = Z.herz.has(k);
     if (Z.tab === "merkliste") zeichnen();
     document.querySelectorAll("[data-herz]").forEach(x => { if (x.dataset.herz === s.herz) { x.setAttribute("aria-pressed", an); if ("text" in x.dataset) x.textContent = an ? "Gemerkt" : "Merken"; } });
   } else if (s.auf) detail(s.auf);
@@ -149,11 +169,13 @@ document.addEventListener("click", e => {
   else if ("gruppe" in s) { Z.gruppe = s.gruppe; zeichnen(); }
   else if (s.feld) filterSetzen(s.feld, s.wert);
   else if (s.teilen) teilen(s.teilen);
-  else if (s.weg) { Z.weg.add(s.weg); merken("ausgeblendet", [...Z.weg]); $("detail").close(); zeichnen(); melden("Ausgeblendet"); }
+  else if (s.weg) { Z.weg.add(schluessel(finde(s.weg))); merken("ausgeblendet", [...Z.weg]); $("detail").close(); zeichnen(); melden("Ausgeblendet"); }
   else if (s.tat === "zu") $("detail").close();
   else if (s.tat === "leeren") allesLeeren();
   else if (s.tat === "neuladen") location.reload();
 });
+// Aufgeklappte Shop-Listen bleiben offen, auch wenn die Seite neu gezeichnet wird.
+document.addEventListener("toggle", e => { const k = e.target.dataset?.gruppeOffen; if (k) e.target.open ? Z.offen.add(k) : Z.offen.delete(k); }, true);
 $("q").addEventListener("input", e => { Z.q = e.target.value; zeichnen(); });
 $("filterAuf").addEventListener("click", () => { filterZeichnen(); $("filter").showModal(); });
 $("liga").addEventListener("change", e => filterSetzen("liga", e.target.value));
@@ -199,8 +221,10 @@ async function laden() {
     const a = await fetch("data/deals.json", { cache: "no-cache" }); if (!a.ok) throw new Error(a.status);
     const j = await a.json();
     Z.deals = j.deals; Z.tag = j.stand.slice(0, 10);
+    // Früher Gemerktes war je Shop gespeichert, jetzt zählt das Trikot.
+    Z.herz = new Map([...Z.herz.values()].map(d => { const x = Z.deals.find(y => y.id === d.id) || d; return [schluessel(x), x]; }));
     const tag = Z.tag === heute() ? "heute" : datum(Z.tag).slice(0, -4);
-    $("stand").textContent = `${j.deals.length} Angebote, Stand ${tag} ${j.stand.slice(11, 16)} Uhr`;
+    $("stand").textContent = `${gruppieren(j.deals).length} Trikots, Stand ${tag} ${j.stand.slice(11, 16)} Uhr`;
   } catch { if (!Z.deals.length) $("stand").textContent = "Die Deals konnten nicht geladen werden"; }
   zeichnen();
 }

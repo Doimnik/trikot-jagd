@@ -19,6 +19,7 @@ Die Fotos kommen direkt von den Shops und liegen nicht in diesem Projekt.
 ## Fertig
 
 - Deals, Retro, Merkliste, Echtheits-Check
+- Gleiches Trikot in mehreren Shops steht nur einmal da, mit ausklappbarer Shop- und Preisliste (gleiche Artikelnummer)
 - Suche, Filter (Liga, Größe, Zustand, Preis), Sortierung, Teilen, Ausblenden
 - App ist online, Freunde brauchen nur den Link
 - Heller und dunkler Modus, letzter Stand auch ohne Internet
