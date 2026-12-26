@@ -4,6 +4,8 @@ Web-App für günstige originale Fußballtrikots, neu, gebraucht und retro. Läu
 
 ## Starten
 
+Adresse, sobald GitHub Pages eingeschaltet ist: https://doimnik.github.io/trikot-jagd/
+
 Die App liegt fertig im Ordner `docs`. Zum Ausprobieren am Computer: `python3 -m http.server -d docs` und dann `http://localhost:8000` öffnen.
 
 ## So kommen die Deals hinein
