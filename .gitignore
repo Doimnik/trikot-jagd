@@ -1,0 +1,34 @@
+# Godot
+.godot/
+.import/
+export/
+*.translation
+# Node / Web / Apps
+node_modules/
+dist/
+release/
+.expo/
+# Python
+__pycache__/
+.venv/
+# Builds
+build/output/
+*.exe
+*.apk
+*.aab
+# Blender-Sicherungen
+*.blend1
+*.blend2
+# Zugangsdaten
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+export_credentials.cfg
+# System
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+graphify-out/
