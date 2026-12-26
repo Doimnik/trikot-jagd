@@ -1,6 +1,6 @@
 // Immer zuerst das Netz fragen, damit Deals und App aktuell sind. Ohne Netz: letzter Stand.
-const LAGER = "trikot-jagd-2";
-const HUELLE = ["./", "index.html", "app.css?v=2", "app.js?v=2", "manifest.webmanifest", "data/deals.json", "fonts/archivo-latin-full-normal.woff2", "icons/icon-192.png"];
+const LAGER = "trikot-jagd-3";
+const HUELLE = ["./", "index.html", "app.css?v=2", "app.js?v=3", "manifest.webmanifest", "data/deals.json", "fonts/archivo-latin-full-normal.woff2", "icons/icon-192.png"];
 self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(caches.open(LAGER).then(c => c.addAll(HUELLE))); });
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== LAGER).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener("fetch", e => {

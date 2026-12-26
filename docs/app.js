@@ -60,10 +60,12 @@ const angeboteVon = d => gruppieren(Z.deals.filter(x => schluessel(x) === schlue
 
 const shopListe = angebote => `<ul class="shops">${angebote.map(d => `<li><a href="${/^https:\/\//.test(d.url) ? esc(d.url) : "#"}" target="_blank" rel="noopener noreferrer"><span>${esc(d.shop)}${d.versand ? `<small>${esc(d.versand)}</small>` : ""}</span><b>${euro(d.preis)}</b></a></li>`).join("")}</ul>`;
 
+const zustand = d => (d.zustand === "gebraucht" ? "Gebraucht" : "Neuware") + (d.vergleich > d.preis ? `, sonst ca. ${euro(d.vergleich)}` : "");
+
 function karte(d) {
   const p = rabatt(d), fort = !d.angebote, n = d.angebote?.length || 1;
   return `<article class="karte"><button class="auf" type="button" data-auf="${esc(d.id)}">${foto(d)}<h3>${esc(d.titel)}</h3>
-    <p>${p ? `<s>${euro(d.preisAlt)}</s> −${p} %` : d.zustand === "gebraucht" ? "Gebraucht" : "Neuware"}</p>
+    <p>${p ? `<s>${euro(d.preisAlt)}</s> −${p} %` : zustand(d)}</p>
     <p>${fort ? "Nicht mehr im Angebot" : `${d.gefunden === Z.tag ? '<span class="neu">Neu</span> bei ' : ""}${esc(d.shop)}`}</p></button>${herzKnopf(d)}
     ${n > 1 ? `<details class="mehr" data-gruppe-offen="${esc(schluessel(d))}"${Z.offen.has(schluessel(d)) ? " open" : ""}><summary>In ${n} Shops</summary>${shopListe(d.angebote)}</details>` : ""}</article>`;
 }
@@ -127,7 +129,7 @@ const finde = id => Z.deals.find(d => d.id === id) || [...Z.herz.values()].find(
 function detail(id) {
   const d = finde(id); if (!d) return;
   const p = rabatt(d), url = /^https:\/\//.test(d.url) ? d.url : "", angebote = angeboteVon(d), an = Z.herz.has(schluessel(d));
-  const zeilen = [["Größen", d.groessen], ["Zustand", d.zustand === "gebraucht" ? "Gebraucht" : "Neu"], ["Liga", d.liga], ["Gefunden", datum(d.gefunden)]].filter(z => z[1]);
+  const zeilen = [["Größen", d.groessen], ["Zustand", d.zustand === "gebraucht" ? "Gebraucht" : "Neu"], ["Sonst ca.", d.vergleich > d.preis ? euro(d.vergleich) : ""], ["Fotos", d.fotos], ["Liga", d.liga], ["Gefunden", datum(d.gefunden)]].filter(z => z[1]);
   $("detail").innerHTML = `<div class="detail"><button class="zu" type="button" data-tat="zu" aria-label="Schließen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>${foto(d)}<div class="text">
     <h2>${esc(d.titel)}</h2>${p ? `<p><s>${euro(d.preisAlt)}</s> −${p} %</p>` : ""}${d.hinweis ? `<p>${esc(d.hinweis)}</p>` : ""}
     <dl class="daten">${zeilen.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join("")}</dl>
@@ -205,6 +207,7 @@ $("wissen").innerHTML = `<h2>Ist das Trikot echt?</h2><p>Wichtig vor allem bei V
 <li><b>Wappen und Logos:</b> Sie sind sauber gestickt oder gepresst, ohne lose Fäden.</li>
 <li><b>Sponsor und Schrift:</b> Vergleiche Größe, Position und Farbe mit Spielfotos der Saison.</li>
 <li><b>Verkäufer:</b> Viele gleiche Trikots in allen Größen sind ein Warnzeichen.</li>
+<li><b>Foto-Check:</b> Steht bei einem Angebot „Fotos geprüft“, passt das Trikot auf den Fotos zur Beschreibung. Eine Garantie für Echtheit ist das nicht.</li>
 <li><b>Bezahlen:</b> Nur mit Käuferschutz, nie per Überweisung an Fremde.</li></ul>
 <h2>Shops für Retro-Trikots</h2><p>Diese Shops geben an, Originale von damals zu verkaufen.</p><ul>
 ${[["Trikotparadies", "https://trikotparadies.shop/de-de"], ["Kickitvintage", "https://kickitvintage.de/"], ["Trikotstoff", "https://trikotstoff.de/collections/retrotrikots"], ["Vintagescore", "https://vintagescore.de/"], ["The Hoff Classics", "https://www.thehoffclassics.com/"], ["Retro-Star", "https://www.retro-star.de/"], ["Classic-Shirts (Polen)", "https://classic-shirts.com/"], ["First11 (Niederlande)", "https://first11shirts.com/"], ["Classic Football Shirts", "https://www.classicfootballshirts.co.uk/"]].map(([n, u]) => `<li><a href="${u}" target="_blank" rel="noopener noreferrer">${n}</a></li>`).join("")}</ul>

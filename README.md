@@ -16,6 +16,16 @@ Die App liegt fertig im Ordner `docs`. Zum Ausprobieren am Computer: `python3 -m
 
 Die Fotos kommen direkt von den Shops und liegen nicht in diesem Projekt.
 
+## Privatanzeigen (Vinted, Kleinanzeigen) prüfen
+
+Die tägliche Suche kann keine Fotos ansehen. Sie legt Privatanzeigen deshalb in der Datenbank unter `kandidaten` ab. Auf „Prüf die Trikot-Kandidaten“ im Chat (mit Browser):
+
+1. Anzeige öffnen: noch da? Preis mit Käuferschutz und Versand?
+2. Alle Fotos ansehen: Verein, Saison, Hersteller, Sponsor, Wappen, Etikett, Schäden. Passt etwas nicht zur Beschreibung oder ist es ein Amateur-, Fan- oder Trainingsshirt: nicht übernehmen.
+3. Preis mit mindestens zwei anderen Angeboten des gleichen Trikots vergleichen (Fachshops, andere Anzeigen).
+4. Gute Funde nach `deals` übernehmen, mit `vergleich` (üblicher Preis in Euro) und `fotos` (was geprüft wurde). Keine Namen oder Orte von Verkäufern speichern, kein Foto übernehmen, auf dem Personen zu sehen sind.
+5. Geprüfte Kandidaten löschen, dann `werkzeug/export.py` ausführen und hochladen.
+
 ## Fertig
 
 - Deals, Retro, Merkliste, Echtheits-Check

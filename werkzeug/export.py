@@ -11,7 +11,7 @@ import json, os, re, sys
 HIER = os.path.dirname(os.path.abspath(__file__))
 ZIEL = os.path.join(HIER, "..", "docs", "data", "deals.json")
 FELDER = ["titel", "verein", "kategorie", "liga", "land", "retro", "preis", "preisAlt", "shop",
-          "url", "bild", "zustand", "groessen", "gefunden", "hinweis", "farbe1", "farbe2", "versand", "gruppe"]
+          "url", "bild", "zustand", "groessen", "gefunden", "hinweis", "farbe1", "farbe2", "vergleich", "fotos", "versand", "gruppe"]
 
 # adidas JN2074, Nike IO8621-100, PUMA 779757_01
 NUMMER = r"[A-Z]{2}\d{4}(?:-\d{3})?|\d{6}(?:[-_]\d\d)?"
