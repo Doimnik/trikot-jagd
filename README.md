@@ -14,6 +14,13 @@ Die App liegt fertig im Ordner `docs`. Zum Ausprobieren am Computer: `python3 -m
 2. `werkzeug/export.py` macht daraus `docs/data/deals.json`. Diese Datei liest die App.
 3. `werkzeug/bilder.json` enthält Fotos für ältere Funde. Neue Funde bringen ihr Foto selbst mit (Feld `bild`).
 
+## Abgelaufene Angebote verschwinden von selbst
+
+- Jeden Tag schaut die Suche in den Shops nach, was es noch gibt. Ausverkauft, weg oder nicht mehr günstig: wird gelöscht.
+- `werkzeug/geprueft.json` merkt sich, wann jedes Angebot zuletzt im Shop gesehen wurde. Nach 7 Tagen ohne Bestätigung fällt es heraus.
+- Endet ein Angebot an einem festen Tag, steht der Tag in der Datenbank im Feld `bis`. Danach ist es weg.
+- Die App prüft die 7 Tage und das Enddatum auch selbst, falls die Suche einmal ausfällt.
+
 Die Fotos kommen direkt von den Shops und liegen nicht in diesem Projekt.
 
 ## Privatanzeigen (Vinted, Kleinanzeigen) prüfen
@@ -31,6 +38,7 @@ Die tägliche Suche kann keine Fotos ansehen. Sie legt Privatanzeigen deshalb in
 - Deals, Retro, Merkliste, Echtheits-Check
 - Gleiches Trikot in mehreren Shops steht nur einmal da, mit ausklappbarer Shop- und Preisliste (gleiche Artikelnummer)
 - Suche, Filter (Liga, Größe, Zustand, Preis), Sortierung, Teilen, Ausblenden
+- Abgelaufene Angebote werden automatisch entfernt, „Zuletzt geprüft“ steht bei jedem Trikot
 - App ist online, Freunde brauchen nur den Link
 - Heller und dunkler Modus, letzter Stand auch ohne Internet
 

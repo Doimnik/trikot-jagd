@@ -6,6 +6,14 @@ const rabatt = d => d.preisAlt > d.preis ? Math.round((1 - d.preis / d.preisAlt)
 const datum = s => { const m = String(s || "").match(/^(\d{4})-(\d\d)-(\d\d)/); return m ? `${+m[3]}.${+m[2]}.${m[1]}` : ""; };
 const heute = () => new Date().toLocaleDateString("sv-SE");
 
+// Abgelaufenes verschwindet von selbst: Enddatum vorbei oder 7 Tage lang nicht im Shop bestätigt.
+// Das filtert auch werkzeug/export.py. Hier greift es, falls die tägliche Suche einmal ausfällt.
+export const TAGE = 7;
+export function gueltig(d, tag = heute()) {
+  if (d.bis && d.bis < tag) return false;
+  return !d.geprueft || (Date.parse(tag) - Date.parse(d.geprueft)) / 864e5 <= TAGE;
+}
+
 // Eigene Merkliste und Filter bleiben nur auf diesem Handy.
 const lesen = (k, sonst) => { try { return JSON.parse(localStorage.getItem(k)) ?? sonst; } catch { return sonst; } };
 const merken = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* privater Modus: gilt dann nur bis zum Schließen */ } };
@@ -88,6 +96,7 @@ function auswahl(ohneFilter) {
 
 function leer() {
   if (Z.tab === "merkliste") return ["Noch nichts gemerkt", "Tippe bei einem Trikot auf das Herz, dann findest du es hier wieder.", ""];
+  if (!Z.deals.length && Z.alles) return ["Gerade keine geprüften Angebote", "Die letzte Prüfung in den Shops ist über eine Woche her. Neue Angebote kommen mit der nächsten Suche.", ""];
   if (!Z.deals.length) return ["Keine Deals geladen", "Prüfe deine Internetverbindung und lade die App neu.", '<button class="knopf" type="button" data-tat="neuladen">Neu laden</button>'];
   return ["Kein Trikot passt dazu", "Mit weniger Filtern oder einem kürzeren Suchwort findest du mehr.", '<button class="knopf" type="button" data-tat="leeren">Suche und Filter zurücksetzen</button>'];
 }
@@ -129,7 +138,7 @@ const finde = id => Z.deals.find(d => d.id === id) || [...Z.herz.values()].find(
 function detail(id) {
   const d = finde(id); if (!d) return;
   const p = rabatt(d), url = /^https:\/\//.test(d.url) ? d.url : "", angebote = angeboteVon(d), an = Z.herz.has(schluessel(d));
-  const zeilen = [["Größen", d.groessen], ["Zustand", d.zustand === "gebraucht" ? "Gebraucht" : "Neu"], ["Sonst ca.", d.vergleich > d.preis ? euro(d.vergleich) : ""], ["Fotos", d.fotos], ["Liga", d.liga], ["Gefunden", datum(d.gefunden)]].filter(z => z[1]);
+  const zeilen = [["Größen", d.groessen], ["Zustand", d.zustand === "gebraucht" ? "Gebraucht" : "Neu"], ["Sonst ca.", d.vergleich > d.preis ? euro(d.vergleich) : ""], ["Fotos", d.fotos], ["Liga", d.liga], ["Gefunden", datum(d.gefunden)], ["Zuletzt geprüft", datum(d.geprueft)], ["Gültig bis", datum(d.bis)]].filter(z => z[1]);
   $("detail").innerHTML = `<div class="detail"><button class="zu" type="button" data-tat="zu" aria-label="Schließen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>${foto(d)}<div class="text">
     <h2>${esc(d.titel)}</h2>${p ? `<p><s>${euro(d.preisAlt)}</s> −${p} %</p>` : ""}${d.hinweis ? `<p>${esc(d.hinweis)}</p>` : ""}
     <dl class="daten">${zeilen.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join("")}</dl>
@@ -211,7 +220,7 @@ $("wissen").innerHTML = `<h2>Ist das Trikot echt?</h2><p>Wichtig vor allem bei V
 <li><b>Bezahlen:</b> Nur mit Käuferschutz, nie per Überweisung an Fremde.</li></ul>
 <h2>Shops für Retro-Trikots</h2><p>Diese Shops geben an, Originale von damals zu verkaufen.</p><ul>
 ${[["Trikotparadies", "https://trikotparadies.shop/de-de"], ["Kickitvintage", "https://kickitvintage.de/"], ["Trikotstoff", "https://trikotstoff.de/collections/retrotrikots"], ["Vintagescore", "https://vintagescore.de/"], ["The Hoff Classics", "https://www.thehoffclassics.com/"], ["Retro-Star", "https://www.retro-star.de/"], ["Classic-Shirts (Polen)", "https://classic-shirts.com/"], ["First11 (Niederlande)", "https://first11shirts.com/"], ["Classic Football Shirts", "https://www.classicfootballshirts.co.uk/"]].map(([n, u]) => `<li><a href="${u}" target="_blank" rel="noopener noreferrer">${n}</a></li>`).join("")}</ul>
-<h2>So funktioniert die App</h2><p>Einmal am Tag gegen Mittag werden Shops und Deal-Seiten durchsucht. Merkliste und Filter bleiben nur auf deinem Handy.</p>`;
+<h2>So funktioniert die App</h2><p>Einmal am Tag gegen Mittag werden Shops und Deal-Seiten durchsucht. Was ausverkauft oder nicht mehr günstig ist, verschwindet dabei. Angebote, die 7 Tage lang nicht bestätigt wurden, fallen auch heraus. Merkliste und Filter bleiben nur auf deinem Handy.</p>`;
 
 const iphone = /iPhone|iPad/.test(navigator.userAgent) && !navigator.standalone;
 $("installieren").hidden = !iphone || lesen("installWeg", false);
@@ -223,11 +232,11 @@ async function laden() {
   try {
     const a = await fetch("data/deals.json", { cache: "no-cache" }); if (!a.ok) throw new Error(a.status);
     const j = await a.json();
-    Z.deals = j.deals; Z.tag = j.stand.slice(0, 10);
+    Z.alles = j.deals.length; Z.deals = j.deals.filter(d => gueltig(d)); Z.tag = j.stand.slice(0, 10);
     // Früher Gemerktes war je Shop gespeichert, jetzt zählt das Trikot.
     Z.herz = new Map([...Z.herz.values()].map(d => { const x = Z.deals.find(y => y.id === d.id) || d; return [schluessel(x), x]; }));
     const tag = Z.tag === heute() ? "heute" : datum(Z.tag).slice(0, -4);
-    $("stand").textContent = `${gruppieren(j.deals).length} Trikots, Stand ${tag} ${j.stand.slice(11, 16)} Uhr`;
+    $("stand").textContent = `${gruppieren(Z.deals).length} Trikots, Stand ${tag} ${j.stand.slice(11, 16)} Uhr`;
   } catch { if (!Z.deals.length) $("stand").textContent = "Die Deals konnten nicht geladen werden"; }
   zeichnen();
 }
