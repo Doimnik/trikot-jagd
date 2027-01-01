@@ -1,7 +1,241 @@
 {
- "stand": "2026-12-31T12:00",
- "neu": 49,
+ "stand": "2027-01-01T12:05",
+ "neu": 9,
  "deals": [
+  {
+   "id": "nike-nigeria-auswaerts-authentic26-20270101",
+   "titel": "Nigeria Authentic Auswärtstrikot 2026",
+   "verein": "Nigeria",
+   "kategorie": "national",
+   "liga": "Nationalteam",
+   "land": "Nationalteams",
+   "retro": false,
+   "preis": 79.99,
+   "preisAlt": 159.99,
+   "shop": "Nike",
+   "url": "https://www.nike.com/de/t/nigeria-2026-auswartsspiel-nike-aero-fit-authentisches-fussballtrikot-herren-2h5LrotQ/IB5205-100",
+   "bild": null,
+   "zustand": "neu",
+   "groessen": "gelistet (Bestand unklar)",
+   "gefunden": "2027-01-01",
+   "hinweis": "Nike Authentic (Aero-FIT), Art.-Nr. IB5205-100, −50 % laut Sale-Übersicht vom 1.1. Mit kostenloser Mitgliedschaft versandfrei, sonst ggf. +5 €. Farben ungefähr.",
+   "farbe1": "#ffffff",
+   "farbe2": "#008751",
+   "vergleich": null,
+   "fotos": null,
+   "versand": null,
+   "gruppe": "IB5205-100",
+   "geprueft": "2027-01-01",
+   "bis": null
+  },
+  {
+   "id": "kickit-darmstadt-ausweich2021-43-l-20270101",
+   "titel": "SV Darmstadt 98 Ausweichtrikot 2020/21 (#43)",
+   "verein": "SV Darmstadt 98",
+   "kategorie": "bundesliga",
+   "liga": "2. Bundesliga",
+   "land": "Deutschland",
+   "retro": false,
+   "preis": 34.99,
+   "preisAlt": null,
+   "shop": "kickitvintage",
+   "url": "https://kickitvintage.de/products/sv-darmstadt-98-trikot-2020-21-third-43-l-craft",
+   "bild": "https://kickitvintage.de/cdn/shop/files/Foto8.12.2026_122700.jpg?v=1796917239&width=533",
+   "zustand": "gebraucht",
+   "groessen": "L",
+   "gefunden": "2027-01-01",
+   "hinweis": "Craft, Größe L, Rückennummer 43, Einzelstück. Zustand im Shop prüfen. Zzgl. Versand. Farben ungefähr.",
+   "farbe1": "#004e9e",
+   "farbe2": "#ffffff",
+   "vergleich": null,
+   "fotos": null,
+   "versand": "zzgl. Versand",
+   "gruppe": "kickit-darmstadt-ausweich2021-43-l-20270101",
+   "geprueft": "2027-01-01",
+   "bis": null
+  },
+  {
+   "id": "kickit-benfica-heim1920-l-20270101",
+   "titel": "Benfica Lissabon Heimtrikot 2019/20",
+   "verein": "Benfica Lissabon",
+   "kategorie": "international",
+   "liga": "Primeira Liga",
+   "land": "Portugal",
+   "retro": false,
+   "preis": 34.99,
+   "preisAlt": null,
+   "shop": "kickitvintage",
+   "url": "https://kickitvintage.de/products/benfica-trikot-2019-20-heim-l-adidas",
+   "bild": "https://kickitvintage.de/cdn/shop/files/Foto24-04-2026_171307-Photoroom.png?v=1778523193&width=533",
+   "zustand": "gebraucht",
+   "groessen": "L",
+   "gefunden": "2027-01-01",
+   "hinweis": "adidas, Größe L, Einzelstück. Zustand im Shop prüfen. Zzgl. Versand.",
+   "farbe1": "#e30613",
+   "farbe2": "#ffffff",
+   "vergleich": null,
+   "fotos": null,
+   "versand": "zzgl. Versand",
+   "gruppe": "kickit-benfica-heim1920-l-20270101",
+   "geprueft": "2027-01-01",
+   "bis": null
+  },
+  {
+   "id": "kickit-bayern-heim9798-l-20270101",
+   "titel": "FC Bayern München Heimtrikot 1997/98",
+   "verein": "FC Bayern München",
+   "kategorie": "bundesliga",
+   "liga": "Bundesliga",
+   "land": "Deutschland",
+   "retro": true,
+   "preis": 64.99,
+   "preisAlt": null,
+   "shop": "kickitvintage",
+   "url": "https://kickitvintage.de/products/fc-bayern-munchen-trikot-1997-98-heim-l-adidas",
+   "bild": "https://kickitvintage.de/cdn/shop/files/Foto8.12.2026_130101-Kopie.jpg?v=1796928255&width=533",
+   "zustand": "gebraucht",
+   "groessen": "L",
+   "gefunden": "2027-01-01",
+   "hinweis": "adidas, Opel, Größe L, Einzelstück. Vergleich: gleiches Trikot in L bei Retro-Star 98,90 € (schon verkauft), auf Kleinanzeigen in L 70 bis 150 €. Zustand im Shop prüfen. Zzgl. Versand.",
+   "farbe1": "#14213d",
+   "farbe2": "#dc052d",
+   "vergleich": 98.9,
+   "fotos": null,
+   "versand": "zzgl. Versand",
+   "gruppe": "kickit-bayern-heim9798-l-20270101",
+   "geprueft": "2027-01-01",
+   "bis": null
+  },
+  {
+   "id": "kickit-bayern-heim9596-xl-20270101",
+   "titel": "FC Bayern München Heimtrikot 1995/96",
+   "verein": "FC Bayern München",
+   "kategorie": "bundesliga",
+   "liga": "Bundesliga",
+   "land": "Deutschland",
+   "retro": true,
+   "preis": 64.99,
+   "preisAlt": null,
+   "shop": "kickitvintage",
+   "url": "https://kickitvintage.de/products/fc-bayern-munchen-trikot-1995-96-heim-xl-adidas-3",
+   "bild": "https://kickitvintage.de/cdn/shop/files/Foto8.12.2026_125154.jpg?v=1796917848&width=533",
+   "zustand": "gebraucht",
+   "groessen": "XL",
+   "gefunden": "2027-01-01",
+   "hinweis": "adidas, Opel, Größe XL, Einzelstück. Vergleich in XL: Kleinanzeigen 99 € VB und 150 €, originalfootball.shop 79 € in schlechtem Zustand (4/10). Zustand im Shop prüfen. Zzgl. Versand. Farben ungefähr.",
+   "farbe1": "#0b3d91",
+   "farbe2": "#dc052d",
+   "vergleich": 99,
+   "fotos": null,
+   "versand": "zzgl. Versand",
+   "gruppe": "kickit-bayern-heim9596-xl-20270101",
+   "geprueft": "2027-01-01",
+   "bis": null
+  },
+  {
+   "id": "kickit-bayern-heim9394-9-xl-20270101",
+   "titel": "FC Bayern München Heimtrikot 1993/94 (#9)",
+   "verein": "FC Bayern München",
+   "kategorie": "bundesliga",
+   "liga": "Bundesliga",
+   "land": "Deutschland",
+   "retro": true,
+   "preis": 74.99,
+   "preisAlt": null,
+   "shop": "kickitvintage",
+   "url": "https://kickitvintage.de/products/fc-bayern-munchen-trikot-1993-94-heim-9-xl-adidas",
+   "bild": "https://kickitvintage.de/cdn/shop/files/Foto8.12.2026_122204.jpg?v=1796841511&width=533",
+   "zustand": "gebraucht",
+   "groessen": "XL",
+   "gefunden": "2027-01-01",
+   "hinweis": "adidas, Größe XL, Rückennummer 9, Einzelstück. Vergleich auf Kleinanzeigen: Händler 99 € (M), privat 100 € (XL, #7) und 79 € (L, mit Fadenziehern). Zustand im Shop prüfen. Zzgl. Versand. Farben ungefähr.",
+   "farbe1": "#dc052d",
+   "farbe2": "#0b3d91",
+   "vergleich": 99,
+   "fotos": null,
+   "versand": "zzgl. Versand",
+   "gruppe": "kickit-bayern-heim9394-9-xl-20270101",
+   "geprueft": "2027-01-01",
+   "bis": null
+  },
+  {
+   "id": "adidas-realmadrid-heim2425-jx2136-20270101",
+   "titel": "Real Madrid Heimtrikot 24/25 (JX2136)",
+   "verein": "Real Madrid",
+   "kategorie": "international",
+   "liga": "La Liga",
+   "land": "Spanien",
+   "retro": false,
+   "preis": 55,
+   "preisAlt": 100,
+   "shop": "adidas Outlet",
+   "url": "https://www.adidas.de/real-madrid-24-25-heimtrikot/JX2136.html",
+   "bild": null,
+   "zustand": "neu",
+   "groessen": "gelistet (Bestand unklar)",
+   "gefunden": "2027-01-01",
+   "hinweis": "Art.-Nr. JX2136, −45 % laut Outlet-Übersicht vom 1.1. Die Ausführung IU5011 der gleichen Saison ist bei SportSpar günstiger (eigener Eintrag). Zzgl. Versand (Betrag nicht angegeben).",
+   "farbe1": "#ffffff",
+   "farbe2": "#111111",
+   "vergleich": 37.94,
+   "fotos": null,
+   "versand": "zzgl. Versand",
+   "gruppe": "JX2136",
+   "geprueft": "2027-01-01",
+   "bis": null
+  },
+  {
+   "id": "adidas-nycfc-auswaerts-authentic2627-20270101",
+   "titel": "New York City FC Authentic Auswärtstrikot 26/27",
+   "verein": "New York City FC",
+   "kategorie": "international",
+   "liga": "MLS",
+   "land": "USA",
+   "retro": false,
+   "preis": 82.5,
+   "preisAlt": 150,
+   "shop": "adidas Outlet",
+   "url": "https://www.adidas.de/new-york-city-fc-26-27-authentic-auswartstrikot/JL6827.html",
+   "bild": null,
+   "zustand": "neu",
+   "groessen": "gelistet (Bestand unklar)",
+   "gefunden": "2027-01-01",
+   "hinweis": "Authentic (Spielerversion), Art.-Nr. JL6827, −45 % laut Outlet-Übersicht (Stand 31.12.). Farben ungefähr. Zzgl. Versand (Betrag nicht angegeben).",
+   "farbe1": "#041e42",
+   "farbe2": "#6cace4",
+   "vergleich": null,
+   "fotos": null,
+   "versand": "zzgl. Versand",
+   "gruppe": "JL6827",
+   "geprueft": "2027-01-01",
+   "bis": null
+  },
+  {
+   "id": "adidas-liverpool-special95-20270101",
+   "titel": "FC Liverpool Retro Sondertrikot 1995 (schwarz)",
+   "verein": "FC Liverpool",
+   "kategorie": "international",
+   "liga": "Premier League",
+   "land": "England",
+   "retro": true,
+   "preis": 75,
+   "preisAlt": 150,
+   "shop": "adidas Outlet",
+   "url": "https://www.adidas.de/fc-liverpool-special-95-trikot/KA8108.html",
+   "bild": "https://www.endclothing.com/cdn/shop/files/fc7ea6dcdd28508f2a06d0f6070f19f8ddfc2189.jpg?v=1788611206&width=1600",
+   "zustand": "neu",
+   "groessen": "gelistet (Bestand unklar)",
+   "gefunden": "2027-01-01",
+   "hinweis": "Offizielle adidas-Neuauflage: Auswärtstrikot von 1995 ganz in Schwarz. Vergleich: END. 98 € (dort ausverkauft). Art.-Nr. KA8108, −50 % laut Outlet-Übersicht vom 1.1. Zzgl. Versand (Betrag nicht angegeben).",
+   "farbe1": "#111111",
+   "farbe2": "#4a4a4a",
+   "vergleich": 98,
+   "fotos": null,
+   "versand": "zzgl. Versand",
+   "gruppe": "KA8108",
+   "geprueft": "2027-01-01",
+   "bis": null
+  },
   {
    "id": "unisport-tuerkei-heim-langarm26-20261231",
    "titel": "Türkei Heimtrikot Langarm 2026",
@@ -129,7 +363,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "dänemark authentic heimtrikot 26/27 (pro)",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -311,7 +545,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "779713",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -337,7 +571,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "779971",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -415,7 +649,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "IB5308-302",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -441,7 +675,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "IO8619-455",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -467,7 +701,7 @@
    "fotos": null,
    "versand": null,
    "gruppe": "IO8642-455",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -727,7 +961,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "juventus auswärtstrikot 26/27",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -779,7 +1013,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "fc arsenal auswärtstrikot 26/27",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -1039,7 +1273,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JI7268",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -1117,7 +1351,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JF0604",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -1169,7 +1403,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JJ2137",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -1195,7 +1429,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JJ2144",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -1221,7 +1455,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JN8495",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -1247,7 +1481,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "KE6801",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -1715,7 +1949,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "779771",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -1741,7 +1975,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "779813",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -1767,7 +2001,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "779811",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -2001,7 +2235,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JM4863",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -2105,7 +2339,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JL6843",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -2131,7 +2365,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "IX8095",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -2157,7 +2391,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JX2120",
-   "geprueft": "2026-12-30",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -2183,7 +2417,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JX2134",
-   "geprueft": "2026-12-30",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -2443,7 +2677,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "KA8093",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -2469,7 +2703,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JV6487",
-   "geprueft": "2026-12-30",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -2495,7 +2729,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JV6488",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -2859,7 +3093,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JJ2145",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -2911,7 +3145,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "KE3906",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -2989,7 +3223,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "real madrid authentic ausweichtrikot 26/27",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -3093,7 +3327,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "781454",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -3119,7 +3353,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "fc liverpool auswärtstrikot langarm 26/27 (champions league)",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -3145,7 +3379,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "bayer leverkusen heimtrikot 26/27",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -3223,7 +3457,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "KC2285",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -3327,7 +3561,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "IB3144-413",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -3379,7 +3613,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "dänemark heimtrikot 26/27",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -3431,7 +3665,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "atalanta bergamo heimtrikot 26/27",
-   "geprueft": "2026-12-29",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -3483,7 +3717,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "IU5011",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -3509,7 +3743,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "IX8095",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -3535,7 +3769,7 @@
    "fotos": null,
    "versand": null,
    "gruppe": "IO8874-614",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -3561,7 +3795,7 @@
    "fotos": null,
    "versand": null,
    "gruppe": "IO8528-100",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -3587,7 +3821,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "kickit-spanien-heim2010-xl-20261229",
-   "geprueft": "2026-12-30",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -3639,7 +3873,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "kickit-frankfurt-heim1011-xl-20261229",
-   "geprueft": "2026-12-30",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -3665,7 +3899,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "KD3999",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -3691,7 +3925,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "kickit-dfb-heim2016-l-20261229",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -3717,7 +3951,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "kickit-dfb-heim2006-l-20261229",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -3743,7 +3977,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "kickit-dfb-auswaerts26-xl-20261229",
-   "geprueft": "2026-12-30",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -3899,7 +4133,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JV5839",
-   "geprueft": "2026-12-30",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -4185,7 +4419,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JI7272",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -4289,7 +4523,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JL8487",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -4315,7 +4549,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JL8488",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -4549,7 +4783,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "946424",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -4575,32 +4809,6 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "KD8363",
-   "geprueft": "2026-12-31",
-   "bis": null
-  },
-  {
-   "id": "sportdeal24-dfb-ausweich-langarm26-20261228",
-   "titel": "Deutschland Ausweichtrikot Langarm 2026 (schwarz)",
-   "verein": "Deutschland",
-   "kategorie": "national",
-   "liga": "Nationalteam",
-   "land": "Nationalteams",
-   "retro": false,
-   "preis": 79.99,
-   "preisAlt": 110,
-   "shop": "sportdeal24",
-   "url": "https://www.fussballnationalmannschaft.net/partner/sd24-produkt/3482601/361460",
-   "bild": "https://assets.adidas.com/images/w_600,f_auto,q_auto/9bf49720f53441ae83a9387de5478a6c_9366/Deutschland_26_Ausweichtrikot_langarmlig_Schwarz_KS5182_000_plp_model.jpg",
-   "zustand": "neu",
-   "groessen": "S–4XL inkl. L, XL (Bericht 28.12.)",
-   "gefunden": "2026-12-28",
-   "hinweis": "adidas Art.-Nr. KS5182, −27 %. In XL auch bei 11teamsports für 76,96 €. In L günstiger im DFB-Fanshop (60,77 €). Link führt über den Bericht zum Shop. Zzgl. Versand.",
-   "farbe1": "#111111",
-   "farbe2": "#c9a227",
-   "vergleich": 60.77,
-   "fotos": null,
-   "versand": "zzgl. Versand",
-   "gruppe": "KS5182",
    "geprueft": "2026-12-31",
    "bis": null
   },
@@ -4653,7 +4861,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "fc schalke 04 heimtrikot 22/23",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -4705,7 +4913,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "kickit-hoffenheim-heim0910-l-20261228",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -4783,7 +4991,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "kickit-argentinien1990-reissue2002-l-20261228",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -4913,7 +5121,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JJ2245",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -4991,7 +5199,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "IN0656",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5017,7 +5225,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "KB9023",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5069,7 +5277,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JX7840",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5121,7 +5329,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JN8053",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5251,7 +5459,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "KK6442",
-   "geprueft": "2026-12-30",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5303,7 +5511,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JY0247",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5329,7 +5537,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JM1336",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5355,7 +5563,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JM1381",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5381,7 +5589,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "KA4039",
-   "geprueft": "2026-12-30",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5433,7 +5641,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "thehoff-dfb-confed2017-heim-20261226",
-   "geprueft": "2026-12-30",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5511,7 +5719,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "IO8507-100",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5615,7 +5823,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JV5918",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5641,7 +5849,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "KC8704",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5667,7 +5875,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "KK6459",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5693,7 +5901,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "KD8363",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5719,7 +5927,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JM1380",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5745,7 +5953,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JN2070",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5771,33 +5979,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JM1382",
-   "geprueft": "2026-12-31",
-   "bis": null
-  },
-  {
-   "id": "adidas-dfb-ausweich-langarm26-20261226",
-   "titel": "Deutschland Ausweichtrikot Langarm 2026 (schwarz)",
-   "verein": "Deutschland",
-   "kategorie": "national",
-   "liga": "Nationalteam",
-   "land": "Nationalteams",
-   "retro": false,
-   "preis": 88,
-   "preisAlt": 110,
-   "shop": "adidas Outlet",
-   "url": "https://www.adidas.de/deutschland-26-ausweichtrikot_-langarmlig/KS5182.html",
-   "bild": "https://assets.adidas.com/images/w_383,h_383,f_auto,q_auto,fl_lossy,c_fill,g_auto/9bf49720f53441ae83a9387de5478a6c_9366/Deutschland_26_Ausweichtrikot_langarmlig_Schwarz_KS5182_000_plp_model.jpg",
-   "zustand": "neu",
-   "groessen": "gelistet (Bestand unklar)",
-   "gefunden": "2026-12-26",
-   "hinweis": "Art.-Nr. KS5182, −20 %. Zzgl. Versand (Betrag nicht angegeben).",
-   "farbe1": "#111111",
-   "farbe2": "#c9a227",
-   "vergleich": null,
-   "fotos": null,
-   "versand": "zzgl. Versand",
-   "gruppe": "KS5182",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5823,7 +6005,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JN2074",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5849,7 +6031,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "KE6802",
-   "geprueft": "2026-12-30",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5875,7 +6057,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "783063",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5927,7 +6109,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "780222",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -5983,32 +6165,6 @@
    "bis": null
   },
   {
-   "id": "puma-leipzig-ausweich2526-20261225",
-   "titel": "RB Leipzig Ausweichtrikot 25/26",
-   "verein": "RB Leipzig",
-   "kategorie": "bundesliga",
-   "liga": "Bundesliga",
-   "land": "Deutschland",
-   "retro": false,
-   "preis": 28.95,
-   "preisAlt": 94.95,
-   "shop": "PUMA Outlet",
-   "url": "https://eu.puma.com/de/de/pd/rb-leipzig-25-26-ausweichtrikot-herren/779885",
-   "bild": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/779885/03/mod01/fnd/EEA/fmt/png/RB-Leipzig-25/26-Ausweichtrikot-Herren",
-   "zustand": "neu",
-   "groessen": "XS–3XL gelistet (Bestand unklar)",
-   "gefunden": "2026-12-25",
-   "hinweis": "PUMA Art.-Nr. 779885_03, schwarz/rot, −70 %. Zzgl. Versand (frei erst ab 50 €, Betrag nicht angegeben).",
-   "farbe1": "#111111",
-   "farbe2": "#dd0741",
-   "vergleich": null,
-   "fotos": null,
-   "versand": "zzgl. Versand",
-   "gruppe": "779885",
-   "geprueft": "2026-12-25",
-   "bis": null
-  },
-  {
    "id": "puma-kiel-auswaerts2526-20261225",
    "titel": "Holstein Kiel Auswärtstrikot 25/26",
    "verein": "Holstein Kiel",
@@ -6057,7 +6213,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "779764",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6083,7 +6239,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "779809",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6135,7 +6291,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "IO8505-625",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6161,7 +6317,7 @@
    "fotos": null,
    "versand": null,
    "gruppe": "IB5164-302",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6187,7 +6343,7 @@
    "fotos": null,
    "versand": null,
    "gruppe": "IO8643-100",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6291,7 +6447,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JJ4182",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6317,7 +6473,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JV5920",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6343,7 +6499,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JI7297",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6369,7 +6525,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JJ2243",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6395,7 +6551,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JV6448",
-   "geprueft": "2026-12-28",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6525,7 +6681,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "IU1315",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6577,7 +6733,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JJ4187",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6603,7 +6759,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "779881",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6681,7 +6837,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "fc st. pauli heimtrikot 26/27",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6733,7 +6889,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "borussia dortmund auswärtstrikot 26/27",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6785,7 +6941,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JV6464",
-   "geprueft": "2026-12-30",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6811,7 +6967,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JJ1392",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6863,7 +7019,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "fc liverpool auswärtstrikot 26/27",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6889,7 +7045,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "KC2285",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6941,7 +7097,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "KK6437",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6967,7 +7123,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JN3705",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -6993,7 +7149,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JZ6941",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -7019,7 +7175,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "KD3999",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -7045,7 +7201,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JN2066",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -7071,7 +7227,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JD1418",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -7097,7 +7253,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "JJ2143",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -7201,7 +7357,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "785889",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -7227,7 +7383,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "779757",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -7253,7 +7409,7 @@
    "fotos": null,
    "versand": "zzgl. Versand",
    "gruppe": "783021",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -7279,7 +7435,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "IB5376-100",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -7305,34 +7461,8 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "IO8621-100",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
-  },
-  {
-   "id": "dfbfanshop-dfb-ausweich-langarm-schwarz-20261222",
-   "titel": "Deutschland Ausweichtrikot Langarm 2026 (schwarz)",
-   "verein": "Deutschland",
-   "kategorie": "national",
-   "liga": "Nationalteam",
-   "land": "Nationalteams",
-   "retro": false,
-   "preis": 60.77,
-   "preisAlt": 110,
-   "shop": "DFB-Fanshop",
-   "url": "https://www.fussballnationalmannschaft.net/partner/dfb-produkt/203949020/361460",
-   "bild": "https://assets.adidas.com/images/w_600,f_auto,q_auto/9bf49720f53441ae83a9387de5478a6c_9366/Deutschland_26_Ausweichtrikot_langarmlig_Schwarz_KS5182_000_plp_model.jpg",
-   "zustand": "neu",
-   "groessen": "S, M, L, XXL, 3XL (XL ausverkauft, Bericht 28.12.)",
-   "gefunden": "2026-12-22",
-   "hinweis": "Schwarzes adidas-Abschiedstrikot Langarm, Art.-Nr. KS5182, mit Code EXTRA15 60,77 € (−45 %, Bericht 28.12.) – Preis im Warenkorb prüfen. Achtung: Der DFB-Fanshop schließt am 31.12.2026. Zzgl. Versand.",
-   "farbe1": "#111111",
-   "farbe2": "#c9a227",
-   "vergleich": null,
-   "fotos": null,
-   "versand": "zzgl. Versand",
-   "gruppe": "KS5182",
-   "geprueft": "2026-12-31",
-   "bis": "2026-12-31"
   },
   {
    "id": "11ts-dfb-heim-langarm26-20261222",
@@ -7383,7 +7513,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "946437",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
@@ -7617,7 +7747,7 @@
    "fotos": null,
    "versand": "inkl. Versand",
    "gruppe": "783079",
-   "geprueft": "2026-12-31",
+   "geprueft": "2027-01-01",
    "bis": null
   },
   {
