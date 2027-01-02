@@ -38,6 +38,13 @@ def artikelnummer(d):
     return nr[:6] if nr[0].isdigit() else nr
 
 
+def bildadresse(url):
+    """Nur Bilder, die in der App auch sichtbar sind: adidas ohne Querformat-Zuschnitt, gesperrte Shops ohne Bild."""
+    if not str(url or "").startswith("https://") or "classicfootballshirts.co.uk" in url:
+        return None
+    return re.sub(r"(assets\.adidas\.com/images/).*h_630.*?/([0-9a-f]{32}_)", r"\1w_600,f_auto,q_auto/\2", url)
+
+
 def versand(d):
     """Damit die Preise in der Shop-Liste vergleichbar sind."""
     t = (d.get("hinweis") or "").lower()
@@ -107,9 +114,7 @@ def main(datei, stand, neu, bestaetigt=None):
             continue
         if d.get("kategorie") == "union":
             d["kategorie"] = "bundesliga"
-        d["bild"] = d.get("bild") or bilder.get(doc["id"])
-        if not str(d["bild"] or "").startswith("https://"):
-            d["bild"] = None
+        d["bild"] = bildadresse(d.get("bild")) or bildadresse(bilder.get(doc["id"]))
         deals.append({"id": doc["id"], **{f: d.get(f) for f in FELDER}, "versand": versand(d), "_nr": artikelnummer(d), "_code": d.get("artnr")})
     if bestaetigt:
         bestaetigen(bestaetigt, deals, geprueft, heute)
